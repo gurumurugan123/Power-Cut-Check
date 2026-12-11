@@ -1,9 +1,9 @@
 {
-  "lastFetchedAt": "2026-12-10T20:14:19+05:30",
-  "lastFetchedAtUtc": "2026-12-10T14:44:19Z",
+  "lastFetchedAt": "2026-12-11T21:04:59+05:30",
+  "lastFetchedAtUtc": "2026-12-11T15:34:59Z",
   "source": "https://www.tnebltd.gov.in/outages/viewshutdown.xhtml",
   "script": "scrape_tangedco.py --all",
-  "recordCount": 338,
+  "recordCount": 313,
   "circlesAttempted": [
     "CBE/METRO",
     "CBE/NORTH",
@@ -55,7 +55,6 @@
     "CBE/METRO",
     "CBE/NORTH",
     "CBE/SOUTH",
-    "CUDDALORE",
     "CHENNAI - WEST",
     "DHARMAPURI",
     "DINDIGUL",
