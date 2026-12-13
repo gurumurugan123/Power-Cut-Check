@@ -1,9 +1,9 @@
 {
-  "lastFetchedAt": "2026-12-12T20:31:08+05:30",
-  "lastFetchedAtUtc": "2026-12-12T15:01:08Z",
+  "lastFetchedAt": "2026-12-13T19:15:36+05:30",
+  "lastFetchedAtUtc": "2026-12-13T13:45:36Z",
   "source": "https://www.tnebltd.gov.in/outages/viewshutdown.xhtml",
   "script": "scrape_tangedco.py --all",
-  "recordCount": 289,
+  "recordCount": 314,
   "circlesAttempted": [
     "CBE/METRO",
     "CBE/NORTH",
