@@ -1,9 +1,9 @@
 {
-  "lastFetchedAt": "2026-12-13T19:15:36+05:30",
-  "lastFetchedAtUtc": "2026-12-13T13:45:36Z",
+  "lastFetchedAt": "2026-12-14T20:13:10+05:30",
+  "lastFetchedAtUtc": "2026-12-14T14:43:10Z",
   "source": "https://www.tnebltd.gov.in/outages/viewshutdown.xhtml",
   "script": "scrape_tangedco.py --all",
-  "recordCount": 314,
+  "recordCount": 318,
   "circlesAttempted": [
     "CBE/METRO",
     "CBE/NORTH",
@@ -63,6 +63,7 @@
     "KRISHNAGIRI",
     "METTUR",
     "NAGAPATTINAM",
+    "NAMAKKAL",
     "PERAMBALUR",
     "PUDUKKOTTAI",
     "SALEM",
