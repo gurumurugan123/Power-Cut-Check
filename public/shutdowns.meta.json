@@ -1,9 +1,9 @@
 {
-  "lastFetchedAt": "2026-12-16T17:24:36+05:30",
-  "lastFetchedAtUtc": "2026-12-16T11:54:36Z",
+  "lastFetchedAt": "2026-12-17T11:52:01+05:30",
+  "lastFetchedAtUtc": "2026-12-17T06:22:01Z",
   "source": "https://www.tnebltd.gov.in/outages/viewshutdown.xhtml",
   "script": "scrape_tangedco.py --all",
-  "recordCount": 306,
+  "recordCount": 274,
   "circlesAttempted": [
     "CBE/METRO",
     "CBE/NORTH",
@@ -60,7 +60,6 @@
     "DINDIGUL",
     "KARUR",
     "KRISHNAGIRI",
-    "METTUR",
     "NAGAPATTINAM",
     "PERAMBALUR",
     "PUDUKKOTTAI",
