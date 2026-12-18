@@ -167,27 +167,20 @@
   {
     "id": 8,
     "circle": "CBE/NORTH",
-    "town": "S.N.Palayam",
-    "substation": "S.N.PALAYAM 110/11 KV",
-    "feeder": "S.N.PALAYAM 110/11 KV",
+    "town": "Mettupalayam",
+    "substation": "METTUPALAYAM 110/22 KV",
+    "feeder": "METTUPALAYAM 110/22 KV",
     "localities": [
-      "S.N.Palayam",
-      "Pappanaickenputhur",
-      "Vadavalli",
-      "Vedapatty",
-      "Veerakearalam",
-      "Telungupalayam",
-      "Velandipalayam",
-      "Saibabacolony",
-      "Selvapuram",
-      "Gandhinagar",
-      "Anna Nagar",
-      "Lakshmi Nagar"
+      "Mettupalayam",
+      "Sirumugai",
+      "Alangombu",
+      "Jadayampalayam",
+      "Therampalayam"
     ],
-    "date": "2026-12-17",
+    "date": "2026-12-19",
     "fromTime": "10:00",
     "toTime": "15:00",
-    "reason": "1.To carry out maintenance works of 110kV incoming switches, earth pit bolt & nuts tightness checking  2.To carry out MRT & Spl. Mtce Testing works 3.Tree cutting works."
+    "reason": "To carry out maintenance works of all 110kV & 22kV breakers and its accessories & Planned Maintenance Work."
   },
   {
     "id": 9,
@@ -209,24 +202,6 @@
   },
   {
     "id": 10,
-    "circle": "CBE/NORTH",
-    "town": "Mettupalayam",
-    "substation": "METTUPALAYAM 110/22 KV",
-    "feeder": "METTUPALAYAM 110/22 KV",
-    "localities": [
-      "Mettupalayam",
-      "Sirumugai",
-      "Alangombu",
-      "Jadayampalayam",
-      "Therampalayam"
-    ],
-    "date": "2026-12-19",
-    "fromTime": "10:00",
-    "toTime": "15:00",
-    "reason": "To carry out maintenance works of all 110kV & 22kV breakers and its accessories & Planned Maintenance Work."
-  },
-  {
-    "id": 11,
     "circle": "CBE/NORTH",
     "town": "Pasur",
     "substation": "PASUR 110/22-11 KV SS",
@@ -251,7 +226,7 @@
     "reason": "To carry out maintenance works of all 110kV & 22kV breakers and its accessories & Planned Maintenance Work."
   },
   {
-    "id": 12,
+    "id": 11,
     "circle": "CBE/NORTH",
     "town": "Chinnathadagam",
     "substation": "CHINNATHADAGAM  110/22 KV",
@@ -270,7 +245,7 @@
     "reason": "1.To carry out maintenance works of all equipments and  earth pit tightness checking, etc., 2.To carry out maintenance works of tree cutting, low sagging of lines rectification etc., 3.Annual Power Tr"
   },
   {
-    "id": 13,
+    "id": 12,
     "circle": "CBE/NORTH",
     "town": "Anna University",
     "substation": "110//11 KV ANNA UNIVERSITY",
@@ -296,7 +271,7 @@
     "reason": "1.To carry out maintenance works of 110kV incoming switches, earth pit bolt & nuts tightness checking  2.To carry out MRT & Spl. Mtce Testing works 3.Tree cutting works."
   },
   {
-    "id": 14,
+    "id": 13,
     "circle": "CBE/NORTH",
     "town": "Irumborai",
     "substation": "IRUMBARAI 110/11 KV",
@@ -319,7 +294,7 @@
     "reason": "1.To carry out maintenance works of 110kV incoming switches, earth pit bolt & nuts tightness checking  2.To carry out MRT & Spl. Mtce Testing works 3.Tree cutting works."
   },
   {
-    "id": 15,
+    "id": 14,
     "circle": "CBE/NORTH",
     "town": "Paduvampally",
     "substation": "PADHUVAMPALLYSS 110/22KV",
@@ -336,43 +311,7 @@
     "reason": "1. To carry out maintenance works of all 110kV & 22kV breakers and its accessories & Planned Maintenance Work."
   },
   {
-    "id": 16,
-    "circle": "CBE/SOUTH",
-    "town": "Coimbatore",
-    "substation": "KINATHUKADAVU 110 KV",
-    "feeder": "KINATHUKADAVU 110 KV",
-    "localities": [
-      "Sulakkal",
-      "Thamaraikulam",
-      "Part of O.K.Mandapam",
-      "Mandrampalayam",
-      "Kondampatty"
-    ],
-    "date": "2026-12-17",
-    "fromTime": "10:00",
-    "toTime": "15:00",
-    "reason": "Maintenance work"
-  },
-  {
-    "id": 17,
-    "circle": "CBE/SOUTH",
-    "town": "Coimbatore",
-    "substation": "SIDCO (CBE KURICHY) 110 KV",
-    "feeder": "SIDCO (CBE KURICHY) 110 KV",
-    "localities": [
-      "Sidco",
-      "Part of Sundarapuram",
-      "Part of Podanur",
-      "LIC Colony",
-      "Kamaraj Nagar"
-    ],
-    "date": "2026-12-17",
-    "fromTime": "10:00",
-    "toTime": "15:00",
-    "reason": "Maintenance work"
-  },
-  {
-    "id": 18,
+    "id": 15,
     "circle": "CBE/SOUTH",
     "town": "Coimbatore",
     "substation": "SELLAPPAM PALAYAM",
@@ -388,7 +327,7 @@
     "reason": "Maintenance work"
   },
   {
-    "id": 19,
+    "id": 16,
     "circle": "CBE/SOUTH",
     "town": "Coimbatore",
     "substation": "KADUVETTIPALAYAM 110 KV",
@@ -406,7 +345,7 @@
     "reason": "Maintenance work"
   },
   {
-    "id": 20,
+    "id": 17,
     "circle": "CBE/SOUTH",
     "town": "Coimbatore",
     "substation": "KANIYUR 110/33-11KV",
@@ -425,7 +364,7 @@
     "reason": "Maintenance work"
   },
   {
-    "id": 21,
+    "id": 18,
     "circle": "CBE/SOUTH",
     "town": "Coimbatore",
     "substation": "NEGAMAM 110 KV",
@@ -443,7 +382,7 @@
     "reason": "Maintenance work"
   },
   {
-    "id": 22,
+    "id": 19,
     "circle": "CBE/SOUTH",
     "town": "Coimbatore",
     "substation": "KUNIAMUTHUR 110/22 KV SS",
@@ -461,7 +400,7 @@
     "reason": "Maintenance work"
   },
   {
-    "id": 23,
+    "id": 20,
     "circle": "CBE/SOUTH",
     "town": "Coimbatore",
     "substation": "MALAYADIPALAYAM 110/11 KV SS",
@@ -480,7 +419,7 @@
     "reason": "Maintenance work"
   },
   {
-    "id": 24,
+    "id": 21,
     "circle": "CBE/SOUTH",
     "town": "Coimbatore",
     "substation": "OKMANDAPAM 110/22",
@@ -496,7 +435,7 @@
     "reason": "Maintenance work"
   },
   {
-    "id": 25,
+    "id": 22,
     "circle": "CBE/SOUTH",
     "town": "Coimbatore",
     "substation": "KURUNELLIPALAYAM 110/22 KV",
@@ -513,31 +452,7 @@
     "reason": "Maintenance work"
   },
   {
-    "id": 26,
-    "circle": "CUDDALORE",
-    "town": "M.Parur",
-    "substation": "M PARUR",
-    "feeder": "M PARUR",
-    "localities": [
-      "M.Patti",
-      "Chinnavadavadi & Vijayamanagaram",
-      "M.Patti",
-      "Thottikuppam & Reddikuppam",
-      "M.Parur",
-      "Reddikuppam & Thottikuppam",
-      "M.Parur",
-      "Konankuppam &Edachittur",
-      "M.Parur",
-      "Edachittur",
-      "Siruvambar"
-    ],
-    "date": "2026-12-17",
-    "fromTime": "10:00",
-    "toTime": "15:00",
-    "reason": "Maintenance"
-  },
-  {
-    "id": 27,
+    "id": 23,
     "circle": "CUDDALORE",
     "town": "Semmankuppam",
     "substation": "SEMMANKUPPAM 110 KV",
@@ -562,7 +477,33 @@
     "reason": "Maintenance"
   },
   {
-    "id": 28,
+    "id": 24,
+    "circle": "CUDDALORE",
+    "town": "Mettupalayam",
+    "substation": "110/22KV METTUPALAYAM SS",
+    "feeder": "110/22KV METTUPALAYAM SS",
+    "localities": [
+      "Alapakam",
+      "Cinthamanikuppam",
+      "Melpoovanikuppam",
+      "Keezpoovanikuppam",
+      "Pallineeroodai",
+      "Sambaredipalayam",
+      "Ayithurai",
+      "South Poovanikuppam.",
+      "Sirupalaiyur",
+      "Thanoor",
+      "Theerthanagiri",
+      "Karuvepampady",
+      "Poothanagiri"
+    ],
+    "date": "2026-12-19",
+    "fromTime": "10:00",
+    "toTime": "15:00",
+    "reason": "Maintenance"
+  },
+  {
+    "id": 25,
     "circle": "CUDDALORE",
     "town": "Panruti",
     "substation": "PANRUTI URBAN",
@@ -590,7 +531,7 @@
     "reason": "Maintenance"
   },
   {
-    "id": 29,
+    "id": 26,
     "circle": "CUDDALORE",
     "town": "Vadakuthu",
     "substation": "VADAKUTHU 110 KV",
@@ -616,7 +557,7 @@
     "reason": "Maintenance"
   },
   {
-    "id": 30,
+    "id": 27,
     "circle": "CUDDALORE",
     "town": "Chidhambaram",
     "substation": "CHIDAMBARAM 110 KV",
@@ -642,7 +583,7 @@
     "reason": "Maintenance"
   },
   {
-    "id": 31,
+    "id": 28,
     "circle": "CUDDALORE",
     "town": "Virudhachalam",
     "substation": "VIRUDHACHALAM 110 KV",
@@ -668,7 +609,7 @@
     "reason": "Maintenance"
   },
   {
-    "id": 32,
+    "id": 29,
     "circle": "CUDDALORE",
     "town": "Pennadam",
     "substation": "PENNADAM 110/33-11 KVSS",
@@ -698,7 +639,7 @@
     "reason": "Maintenance"
   },
   {
-    "id": 33,
+    "id": 30,
     "circle": "CUDDALORE",
     "town": "Kattumannarkovil",
     "substation": "KATTUMANNARKOIL 110/33-11 KV",
@@ -726,7 +667,7 @@
     "reason": "Maintenance"
   },
   {
-    "id": 34,
+    "id": 31,
     "circle": "CUDDALORE",
     "town": "B.Mutlur",
     "substation": "B.MUTLUR 110 KV",
@@ -754,33 +695,7 @@
     "reason": "Maintenance"
   },
   {
-    "id": 35,
-    "circle": "CUDDALORE",
-    "town": "Mettupalayam",
-    "substation": "110/22KV METTUPALAYAM SS",
-    "feeder": "110/22KV METTUPALAYAM SS",
-    "localities": [
-      "Alapakam",
-      "Cinthamanikuppam",
-      "Melpoovanikuppam",
-      "Keezpoovanikuppam",
-      "Pallineeroodai",
-      "Sambaredipalayam",
-      "Ayithurai",
-      "South Poovanikuppam.",
-      "Sirupalaiyur",
-      "Thanoor",
-      "Theerthanagiri",
-      "Karuvepampady",
-      "Poothanagiri"
-    ],
-    "date": "2026-12-19",
-    "fromTime": "10:00",
-    "toTime": "15:00",
-    "reason": "Maintenance"
-  },
-  {
-    "id": 36,
+    "id": 32,
     "circle": "CUDDALORE",
     "town": "Sethiyathope",
     "substation": "SETHIYATHOPE 110 KV",
@@ -811,7 +726,7 @@
     "reason": "Maintenance"
   },
   {
-    "id": 37,
+    "id": 33,
     "circle": "CUDDALORE",
     "town": "Valayamadevi",
     "substation": "VALAYAMADEVI 110/33-11  KV",
@@ -838,7 +753,62 @@
     "reason": "Maintenance"
   },
   {
-    "id": 38,
+    "id": 34,
+    "circle": "CUDDALORE",
+    "town": "Nathapattu",
+    "substation": "NATHAPATTU 110 KV",
+    "feeder": "NATHAPATTU 110 KV",
+    "localities": [
+      "'Nellikuppam Municipal Area",
+      "Main Road",
+      "Anna Nagar",
+      "Maruthi Nagar",
+      "Marudhadu",
+      "Kumarapuram",
+      "Transport nagar",
+      "Tirupanampakkam",
+      "Kalaiyur",
+      "I.Villagam.",
+      "Karamanikuppam",
+      "Varakalpattu",
+      "Gunamangalam",
+      "Sundarava"
+    ],
+    "date": "2026-12-23",
+    "fromTime": "10:00",
+    "toTime": "15:00",
+    "reason": "Maintenance"
+  },
+  {
+    "id": 35,
+    "circle": "CUDDALORE",
+    "town": "Tholudur",
+    "substation": "THOLUDUR 110/11KVSS",
+    "feeder": "THOLUDUR 110/11KVSS",
+    "localities": [
+      "Vaithiyanathapuram",
+      "Pattakurichi",
+      "Kandamadhan",
+      "Orangur",
+      "Pulikarambalur",
+      "Melakalpoondi",
+      "Chithur",
+      "Lakshmanapuram",
+      "Vadakarampoondi",
+      "Alathur",
+      "Keezhakalpoondi",
+      "Melakalpoondi",
+      "Korakkavadi.Ko.kudikadu.",
+      "Tholudur",
+      "Raman"
+    ],
+    "date": "2026-12-23",
+    "fromTime": "10:00",
+    "toTime": "15:00",
+    "reason": "Maintenance"
+  },
+  {
+    "id": 36,
     "circle": "CUDDALORE",
     "town": "Adari",
     "substation": "ADARI 110/33/11 KV SS",
@@ -868,62 +838,7 @@
     "reason": "Maintenance"
   },
   {
-    "id": 39,
-    "circle": "CUDDALORE",
-    "town": "Tholudur",
-    "substation": "THOLUDUR 110/11KVSS",
-    "feeder": "THOLUDUR 110/11KVSS",
-    "localities": [
-      "Vaithiyanathapuram",
-      "Pattakurichi",
-      "Kandamadhan",
-      "Orangur",
-      "Pulikarambalur",
-      "Melakalpoondi",
-      "Chithur",
-      "Lakshmanapuram",
-      "Vadakarampoondi",
-      "Alathur",
-      "Keezhakalpoondi",
-      "Melakalpoondi",
-      "Korakkavadi.Ko.kudikadu.",
-      "Tholudur",
-      "Raman"
-    ],
-    "date": "2026-12-23",
-    "fromTime": "10:00",
-    "toTime": "15:00",
-    "reason": "Maintenance"
-  },
-  {
-    "id": 40,
-    "circle": "CUDDALORE",
-    "town": "Nathapattu",
-    "substation": "NATHAPATTU 110 KV",
-    "feeder": "NATHAPATTU 110 KV",
-    "localities": [
-      "'Nellikuppam Municipal Area",
-      "Main Road",
-      "Anna Nagar",
-      "Maruthi Nagar",
-      "Marudhadu",
-      "Kumarapuram",
-      "Transport nagar",
-      "Tirupanampakkam",
-      "Kalaiyur",
-      "I.Villagam.",
-      "Karamanikuppam",
-      "Varakalpattu",
-      "Gunamangalam",
-      "Sundarava"
-    ],
-    "date": "2026-12-23",
-    "fromTime": "10:00",
-    "toTime": "15:00",
-    "reason": "Maintenance"
-  },
-  {
-    "id": 41,
+    "id": 37,
     "circle": "CUDDALORE",
     "town": "Keezhakuppam",
     "substation": "KEEZHAKUPPAM 110/22-33  KV",
@@ -951,7 +866,7 @@
     "reason": "Maintenance"
   },
   {
-    "id": 42,
+    "id": 38,
     "circle": "CUDDALORE",
     "town": "Panruti",
     "substation": "PANRUTY RURAL",
@@ -980,7 +895,7 @@
     "reason": "Maintenance"
   },
   {
-    "id": 43,
+    "id": 39,
     "circle": "CUDDALORE",
     "town": "Melapailur",
     "substation": "MELAPALAIYUR",
@@ -1002,7 +917,7 @@
     "reason": "Maintenance"
   },
   {
-    "id": 44,
+    "id": 40,
     "circle": "CUDDALORE",
     "town": "Umangalam",
     "substation": "U.MANGALAM 110/11KVSS",
@@ -1027,29 +942,50 @@
     "reason": "Maintenance"
   },
   {
-    "id": 45,
+    "id": 41,
     "circle": "DHARMAPURI",
-    "town": "Morappur",
-    "substation": "MORAPPUR 110 KVSS",
-    "feeder": "MORAPPUR 110 KVSS",
+    "town": "Ramiyanahally",
+    "substation": "RAMIYANANHALLI 110/33-11",
+    "feeder": "RAMIYANANHALLI 110/33-11",
     "localities": [
-      "Morappur",
-      "Kallur",
-      "Kettanur",
-      "Elavadai",
-      "Sennampatty",
-      "Marithipatty Puthur",
-      "Panamarthupatty",
-      "Moonkelpatty",
-      "Mootur"
+      "Ramiyanahally",
+      "Sinthalpadi",
+      "Pasuvabapuram",
+      "Kaveripuram",
+      "Thenkaraikottai",
+      "Boothanatham"
     ],
-    "date": "2026-12-17",
+    "date": "2026-12-19",
     "fromTime": "10:00",
     "toTime": "15:00",
     "reason": "Maintenance"
   },
   {
-    "id": 46,
+    "id": 42,
+    "circle": "DHARMAPURI",
+    "town": "Harur",
+    "substation": "HARUR 110/11",
+    "feeder": "HARUR 110/11",
+    "localities": [
+      "Harur",
+      "Mopiripatti",
+      "Agaraharam",
+      "Pethoor",
+      "Santhapatti",
+      "Achalvaadi",
+      "P.Thathampatti",
+      "Chinnankuppam",
+      "Gobinathampatti x-Road",
+      "Ellapudayampatti",
+      "Nathiyanoor"
+    ],
+    "date": "2026-12-19",
+    "fromTime": "10:00",
+    "toTime": "15:00",
+    "reason": "Maintenance"
+  },
+  {
+    "id": 43,
     "circle": "DHARMAPURI",
     "town": "Karimangalam",
     "substation": "KARIMANGALAM 110/33-11 KV SS",
@@ -1073,31 +1009,7 @@
     "reason": "Maintenance"
   },
   {
-    "id": 47,
-    "circle": "DHARMAPURI",
-    "town": "Adhiyamankottai",
-    "substation": "ADHIYAMANKOTTAI 110/11",
-    "feeder": "ADHIYAMANKOTTAI 110/11",
-    "localities": [
-      "Adhiyamankottai",
-      "Yelagiri",
-      "Samisettipatty",
-      "Palayamputhur",
-      "Thadangam",
-      "reddihally",
-      "HPCL",
-      "Nagarkoodal",
-      "Parigam",
-      "Police quaters",
-      "vennampatti"
-    ],
-    "date": "2026-12-19",
-    "fromTime": "10:00",
-    "toTime": "15:00",
-    "reason": "Maintenance"
-  },
-  {
-    "id": 48,
+    "id": 44,
     "circle": "DHARMAPURI",
     "town": "Pappireddipatty",
     "substation": "PAPPIREDDIPATTY",
@@ -1123,18 +1035,23 @@
     "reason": "Maintenance"
   },
   {
-    "id": 49,
+    "id": 45,
     "circle": "DHARMAPURI",
-    "town": "Ramiyanahally",
-    "substation": "RAMIYANANHALLI 110/33-11",
-    "feeder": "RAMIYANANHALLI 110/33-11",
+    "town": "Adhiyamankottai",
+    "substation": "ADHIYAMANKOTTAI 110/11",
+    "feeder": "ADHIYAMANKOTTAI 110/11",
     "localities": [
-      "Ramiyanahally",
-      "Sinthalpadi",
-      "Pasuvabapuram",
-      "Kaveripuram",
-      "Thenkaraikottai",
-      "Boothanatham"
+      "Adhiyamankottai",
+      "Yelagiri",
+      "Samisettipatty",
+      "Palayamputhur",
+      "Thadangam",
+      "reddihally",
+      "HPCL",
+      "Nagarkoodal",
+      "Parigam",
+      "Police quaters",
+      "vennampatti"
     ],
     "date": "2026-12-19",
     "fromTime": "10:00",
@@ -1142,100 +1059,23 @@
     "reason": "Maintenance"
   },
   {
-    "id": 50,
-    "circle": "DHARMAPURI",
-    "town": "Harur",
-    "substation": "HARUR 110/11",
-    "feeder": "HARUR 110/11",
-    "localities": [
-      "Harur",
-      "Mopiripatti",
-      "Agaraharam",
-      "Pethoor",
-      "Santhapatti",
-      "Achalvaadi",
-      "P.Thathampatti",
-      "Chinnankuppam",
-      "Gobinathampatti x-Road",
-      "Ellapudayampatti",
-      "Nathiyanoor"
-    ],
-    "date": "2026-12-19",
-    "fromTime": "10:00",
-    "toTime": "15:00",
-    "reason": "Maintenance"
-  },
-  {
-    "id": 51,
+    "id": 46,
     "circle": "DINDIGUL",
     "town": "Palani  TK",
-    "substation": "THALAIYUTHU 110/22KV SS",
-    "feeder": "THALAIYUTHU 110/22KV SS",
+    "substation": "VAGARAI  110/22KV SS",
+    "feeder": "VAGARAI  110/22KV SS",
     "localities": [
-      "CK pudur",
-      "Pappampatty",
-      "Bodupatty",
-      "Kolumbamkondan",
-      "Vayalur",
-      "Pushpathur",
-      "Saminathapuram",
-      "Bodupatty",
-      "Kolumbamkondan"
+      "Thoppampatty",
+      "Appanuthu",
+      "Veppanvalsu"
     ],
-    "date": "2026-12-17",
+    "date": "2026-12-18",
     "fromTime": "10:00",
     "toTime": "15:00",
     "reason": "Maintenance"
   },
   {
-    "id": 52,
-    "circle": "DINDIGUL",
-    "town": "Dindigul East  TK",
-    "substation": "DINDIGUL 110/22KV SS",
-    "feeder": "DINDIGUL 110/22KV SS",
-    "localities": [
-      "Dinidgul Town",
-      "sanarpatty",
-      "MM Kovilur",
-      "Seelapadi",
-      "Balakrishnapuram"
-    ],
-    "date": "2026-12-17",
-    "fromTime": "10:00",
-    "toTime": "15:00",
-    "reason": "Maintenance"
-  },
-  {
-    "id": 53,
-    "circle": "DINDIGUL",
-    "town": "Kodaikanal  Tk",
-    "substation": "KODAIKANAL  110/22KV SS",
-    "feeder": "KODAIKANAL  110/22KV SS",
-    "localities": [
-      "Kodaikanal hill area"
-    ],
-    "date": "2026-12-17",
-    "fromTime": "10:00",
-    "toTime": "15:00",
-    "reason": "Maintenance"
-  },
-  {
-    "id": 54,
-    "circle": "DINDIGUL",
-    "town": "Dindigul West  TK",
-    "substation": "REDDIAYARCHATRAM  110/22KV SS",
-    "feeder": "REDDIAYARCHATRAM  110/22KV SS",
-    "localities": [
-      "Reddiarchatram.Semmadipatty",
-      "Palanganoothu"
-    ],
-    "date": "2026-12-17",
-    "fromTime": "10:00",
-    "toTime": "15:00",
-    "reason": "Maintenance"
-  },
-  {
-    "id": 55,
+    "id": 47,
     "circle": "DINDIGUL",
     "town": "Natham  TK",
     "substation": "SENDURAI 33/11KV SS",
@@ -1252,7 +1092,7 @@
     "reason": "Maintenance"
   },
   {
-    "id": 56,
+    "id": 48,
     "circle": "DINDIGUL",
     "town": "Vedasandur  TK",
     "substation": "PALAYAM 110/11KV SS",
@@ -1272,57 +1112,7 @@
     "reason": "Maintenance"
   },
   {
-    "id": 57,
-    "circle": "DINDIGUL",
-    "town": "Vedasandur  TK",
-    "substation": "ERIODU 110/33-11KV SS",
-    "feeder": "ERIODU 110/33-11KV SS",
-    "localities": [
-      "Eriodu",
-      "Paganatham",
-      "Malwarpatty",
-      "Thottanampatty"
-    ],
-    "date": "2026-12-18",
-    "fromTime": "10:00",
-    "toTime": "15:00",
-    "reason": "Maintenance"
-  },
-  {
-    "id": 58,
-    "circle": "DINDIGUL",
-    "town": "Natham  TK",
-    "substation": "SENDURAI 33/11KV SS",
-    "feeder": "SENDURAI 33/11KV SS",
-    "localities": [
-      "Sendurai",
-      "Kosuvakuruchi",
-      "Pillayarnatham",
-      "Kuppiliyapatty"
-    ],
-    "date": "2026-12-18",
-    "fromTime": "10:00",
-    "toTime": "15:00",
-    "reason": "Maintenance"
-  },
-  {
-    "id": 59,
-    "circle": "DINDIGUL",
-    "town": "Palani  TK",
-    "substation": "VAGARAI  110/22KV SS",
-    "feeder": "VAGARAI  110/22KV SS",
-    "localities": [
-      "Thoppampatty",
-      "Appanuthu",
-      "Veppanvalsu"
-    ],
-    "date": "2026-12-18",
-    "fromTime": "10:00",
-    "toTime": "15:00",
-    "reason": "Maintenance"
-  },
-  {
-    "id": 60,
+    "id": 49,
     "circle": "DINDIGUL",
     "town": "Dindigul East  TK",
     "substation": "SENGURICHI 110/33-22KV SS",
@@ -1339,7 +1129,58 @@
     "reason": "Maintenance"
   },
   {
-    "id": 61,
+    "id": 50,
+    "circle": "DINDIGUL",
+    "town": "Vedasandur  TK",
+    "substation": "ERIODU 110/33-11KV SS",
+    "feeder": "ERIODU 110/33-11KV SS",
+    "localities": [
+      "Eriodu",
+      "Paganatham",
+      "Malwarpatty",
+      "Thottanampatty"
+    ],
+    "date": "2026-12-18",
+    "fromTime": "10:00",
+    "toTime": "15:00",
+    "reason": "Maintenance"
+  },
+  {
+    "id": 51,
+    "circle": "DINDIGUL",
+    "town": "Natham  TK",
+    "substation": "SENDURAI 33/11KV SS",
+    "feeder": "SENDURAI 33/11KV SS",
+    "localities": [
+      "Sendurai",
+      "Kosuvakuruchi",
+      "Pillayarnatham",
+      "Kuppiliyapatty"
+    ],
+    "date": "2026-12-18",
+    "fromTime": "10:00",
+    "toTime": "15:00",
+    "reason": "Maintenance"
+  },
+  {
+    "id": 52,
+    "circle": "DINDIGUL",
+    "town": "Dindigul East  TK",
+    "substation": "KOSAVAPATTY 110/22-11KV SS",
+    "feeder": "KOSAVAPATTY 110/22-11KV SS",
+    "localities": [
+      "Kosavapatty",
+      "Emmakalapuram",
+      "Ragalapuram",
+      "Koovanuthu"
+    ],
+    "date": "2026-12-21",
+    "fromTime": "10:00",
+    "toTime": "15:00",
+    "reason": "Maintenance"
+  },
+  {
+    "id": 53,
     "circle": "DINDIGUL",
     "town": "Vadamadurai",
     "substation": "VADAMADURAI 110/11KV SS",
@@ -1363,7 +1204,7 @@
     "reason": "Maintenance"
   },
   {
-    "id": 62,
+    "id": 54,
     "circle": "DINDIGUL",
     "town": "Natham  TK",
     "substation": "VALAYAPATTY 110/11KV SS",
@@ -1378,7 +1219,7 @@
     "reason": "Maintenance"
   },
   {
-    "id": 63,
+    "id": 55,
     "circle": "DINDIGUL",
     "town": "Ayyampalayam",
     "substation": "AYYAMPALAYAM  110/22KV  SS",
@@ -1400,24 +1241,7 @@
     "reason": "Maintenance"
   },
   {
-    "id": 64,
-    "circle": "DINDIGUL",
-    "town": "Dindigul East  TK",
-    "substation": "KOSAVAPATTY 110/22-11KV SS",
-    "feeder": "KOSAVAPATTY 110/22-11KV SS",
-    "localities": [
-      "Kosavapatty",
-      "Emmakalapuram",
-      "Ragalapuram",
-      "Koovanuthu"
-    ],
-    "date": "2026-12-21",
-    "fromTime": "10:00",
-    "toTime": "15:00",
-    "reason": "Maintenance"
-  },
-  {
-    "id": 65,
+    "id": 56,
     "circle": "DINDIGUL",
     "town": "Vedasandur  TK",
     "substation": "CHINNALUPPAI 33/11KV SS",
@@ -1431,7 +1255,7 @@
     "reason": "Maintenance"
   },
   {
-    "id": 66,
+    "id": 57,
     "circle": "DINDIGUL",
     "town": "Vedasandur  TK",
     "substation": "VALLIPATTY 33/11KV SS",
@@ -1447,7 +1271,7 @@
     "reason": "Maintenance"
   },
   {
-    "id": 67,
+    "id": 58,
     "circle": "DINDIGUL",
     "town": "Vedasandur  TK",
     "substation": "CHATRAPATTY 33/11KV  SS",
@@ -1465,7 +1289,7 @@
     "reason": "Maintenance"
   },
   {
-    "id": 68,
+    "id": 59,
     "circle": "DINDIGUL",
     "town": "Vedasandur  TK",
     "substation": "KOVILUR 110/33-11KV SS",
@@ -1482,7 +1306,7 @@
     "reason": "Maintenance"
   },
   {
-    "id": 69,
+    "id": 60,
     "circle": "DINDIGUL",
     "town": "Dindigul East  TK",
     "substation": "CHINNALUPPAI 33/11KV SS",
@@ -1499,7 +1323,7 @@
     "reason": "Maintenance"
   },
   {
-    "id": 70,
+    "id": 61,
     "circle": "DINDIGUL",
     "town": "Vedasandur  TK",
     "substation": "RENGANATHAPURAM 110/22-11 KV SS",
@@ -1516,7 +1340,7 @@
     "reason": "Maintenance"
   },
   {
-    "id": 71,
+    "id": 62,
     "circle": "DINDIGUL",
     "town": "Vedasandur",
     "substation": "VEDASANDUR 110/22 KV  SS",
@@ -1535,7 +1359,7 @@
     "reason": "Maintenance"
   },
   {
-    "id": 72,
+    "id": 63,
     "circle": "DINDIGUL",
     "town": "Oddanchatram  TK",
     "substation": "CHINNAKAMPATTY 110/22KV SS",
@@ -1552,7 +1376,7 @@
     "reason": "Maintenance"
   },
   {
-    "id": 73,
+    "id": 64,
     "circle": "DINDIGUL",
     "town": "Dindigul West  TK",
     "substation": "LAKSHMANANPATTY 110/33-22KV  SS",
@@ -1567,7 +1391,7 @@
     "reason": "Maintenance"
   },
   {
-    "id": 74,
+    "id": 65,
     "circle": "DINDIGUL",
     "town": "Nilakottai  TK",
     "substation": "ELUVANAMPATTY 110/22KV  SS",
@@ -1583,7 +1407,7 @@
     "reason": "Maintenance"
   },
   {
-    "id": 75,
+    "id": 66,
     "circle": "DINDIGUL",
     "town": "Vedasandur  TK",
     "substation": "MINUKKAMPATTY  110/22 KV SS",
@@ -1598,7 +1422,7 @@
     "reason": "Maintenance"
   },
   {
-    "id": 76,
+    "id": 67,
     "circle": "DINDIGUL",
     "town": "Natham",
     "substation": "NATHAM 110/11KV  SS",
@@ -1615,7 +1439,7 @@
     "reason": "Maintenance"
   },
   {
-    "id": 77,
+    "id": 68,
     "circle": "DINDIGUL",
     "town": "Nilakottai",
     "substation": "NILAKOTTAI 110/22KV SS",
@@ -1630,7 +1454,7 @@
     "reason": "Maintenance"
   },
   {
-    "id": 78,
+    "id": 69,
     "circle": "DINDIGUL",
     "town": "Palani  TK",
     "substation": "PALANI 110/22KV  SS",
@@ -1649,29 +1473,53 @@
     "reason": "Maintenance"
   },
   {
-    "id": 79,
+    "id": 70,
     "circle": "KARUR",
     "town": "karur",
-    "substation": "BALAMBALPURAM 33/11 KV SS",
-    "feeder": "BALAMBALPURAM 33/11 KV SS",
+    "substation": "RAJAPURAM",
+    "feeder": "RAJAPURAM",
     "localities": [
-      "Balambalpuram",
-      "Alamara theru",
-      "Five road",
-      "karupayee koil street",
-      "kacheru pillaiyar koil street",
-      "Mariamman koil",
-      "Anumantharayan koil",
-      "Puthu theru",
-      "Market."
+      "rajapuram",
+      "elamedu",
+      "Punjai kalakuruchy",
+      "nanjai kalakuruchy",
+      "elavanur",
+      "rajapuram",
+      "Thokkupatty puthur",
+      "Sudamani",
+      "anaiputhur"
     ],
-    "date": "2026-12-17",
+    "date": "2026-12-19",
     "fromTime": "10:00",
     "toTime": "15:00",
     "reason": "substation maintennace work"
   },
   {
-    "id": 80,
+    "id": 71,
+    "circle": "KARUR",
+    "town": "karur",
+    "substation": "ANDICHETTIPALAYAM 110 KV",
+    "feeder": "ANDICHETTIPALAYAM 110 KV",
+    "localities": [
+      "Andichettipalyam",
+      "Thennilai",
+      "Kodanthur",
+      "Kattu munnur",
+      "karvali",
+      "vadakarai",
+      "kattampatty",
+      "C.Kudalur",
+      "Periya thirumangalam",
+      "Arangapalayam",
+      "Thokkupatty"
+    ],
+    "date": "2026-12-19",
+    "fromTime": "10:00",
+    "toTime": "15:00",
+    "reason": "substation maintennace work"
+  },
+  {
+    "id": 72,
     "circle": "KARUR",
     "town": "karur",
     "substation": "NOYYAL 110/11 KV SS",
@@ -1697,7 +1545,7 @@
     "reason": "substation maintennace work"
   },
   {
-    "id": 81,
+    "id": 73,
     "circle": "KARUR",
     "town": "karur",
     "substation": "THENNILAI",
@@ -1711,7 +1559,7 @@
     "reason": "substation maintennace work"
   },
   {
-    "id": 82,
+    "id": 74,
     "circle": "KARUR",
     "town": "karur",
     "substation": "Renganadhapuram 33/11",
@@ -1727,53 +1575,27 @@
     "reason": "substation maintennace work"
   },
   {
-    "id": 83,
+    "id": 75,
     "circle": "KARUR",
     "town": "karur",
-    "substation": "RAJAPURAM",
-    "feeder": "RAJAPURAM",
+    "substation": "NACHALUR",
+    "feeder": "NACHALUR",
     "localities": [
-      "rajapuram",
-      "elamedu",
-      "Punjai kalakuruchy",
-      "nanjai kalakuruchy",
-      "elavanur",
-      "rajapuram",
-      "Thokkupatty puthur",
-      "Sudamani",
-      "anaiputhur"
+      "Nachalur",
+      "nallur",
+      "arthampatty",
+      "inungur",
+      "kalingapatty",
+      "puthupatty",
+      "keelapatty and kallai"
     ],
-    "date": "2026-12-19",
+    "date": "2026-12-22",
     "fromTime": "10:00",
     "toTime": "15:00",
     "reason": "substation maintennace work"
   },
   {
-    "id": 84,
-    "circle": "KARUR",
-    "town": "karur",
-    "substation": "ANDICHETTIPALAYAM 110 KV",
-    "feeder": "ANDICHETTIPALAYAM 110 KV",
-    "localities": [
-      "Andichettipalyam",
-      "Thennilai",
-      "Kodanthur",
-      "Kattu munnur",
-      "karvali",
-      "vadakarai",
-      "kattampatty",
-      "C.Kudalur",
-      "Periya thirumangalam",
-      "Arangapalayam",
-      "Thokkupatty"
-    ],
-    "date": "2026-12-19",
-    "fromTime": "10:00",
-    "toTime": "15:00",
-    "reason": "substation maintennace work"
-  },
-  {
-    "id": 85,
+    "id": 76,
     "circle": "KARUR",
     "town": "karur",
     "substation": "VALLAM",
@@ -1798,7 +1620,7 @@
     "reason": "substation maintennace work"
   },
   {
-    "id": 86,
+    "id": 77,
     "circle": "KARUR",
     "town": "karur",
     "substation": "33/11KV Panickampatty",
@@ -1819,7 +1641,7 @@
     "reason": "substation maintennace work"
   },
   {
-    "id": 87,
+    "id": 78,
     "circle": "KARUR",
     "town": "karur",
     "substation": "MAYANOOR  110 KV",
@@ -1845,27 +1667,7 @@
     "reason": "substation maintennace work"
   },
   {
-    "id": 88,
-    "circle": "KARUR",
-    "town": "karur",
-    "substation": "NACHALUR",
-    "feeder": "NACHALUR",
-    "localities": [
-      "Nachalur",
-      "nallur",
-      "arthampatty",
-      "inungur",
-      "kalingapatty",
-      "puthupatty",
-      "keelapatty and kallai"
-    ],
-    "date": "2026-12-22",
-    "fromTime": "10:00",
-    "toTime": "15:00",
-    "reason": "substation maintennace work"
-  },
-  {
-    "id": 89,
+    "id": 79,
     "circle": "KARUR",
     "town": "karur",
     "substation": "THOGAMALAI 33 KV",
@@ -1892,7 +1694,7 @@
     "reason": "substation maintennace work"
   },
   {
-    "id": 90,
+    "id": 80,
     "circle": "KARUR",
     "town": "karur",
     "substation": "AYYERMALAI  110 KV",
@@ -1920,7 +1722,7 @@
     "reason": "substation maintennace work"
   },
   {
-    "id": 91,
+    "id": 81,
     "circle": "KARUR",
     "town": "karur",
     "substation": "VELLIYANAI 110 KV",
@@ -1944,7 +1746,7 @@
     "reason": "substation maintennace work"
   },
   {
-    "id": 92,
+    "id": 82,
     "circle": "KARUR",
     "town": "karur",
     "substation": "THANTHONIMALAI",
@@ -1972,7 +1774,7 @@
     "reason": "substation maintennace work"
   },
   {
-    "id": 93,
+    "id": 83,
     "circle": "KARUR",
     "town": "karur",
     "substation": "KARUR  110/11 KV",
@@ -1999,7 +1801,7 @@
     "reason": "substation maintennace work"
   },
   {
-    "id": 94,
+    "id": 84,
     "circle": "KARUR",
     "town": "karur",
     "substation": "CHINTHAMANIPATTY  33/11 KV",
@@ -2027,7 +1829,7 @@
     "reason": "Maintenance Work"
   },
   {
-    "id": 95,
+    "id": 85,
     "circle": "KARUR",
     "town": "karur",
     "substation": "PUGALUR 110 KV",
@@ -2048,7 +1850,7 @@
     "reason": "substation maintennace work"
   },
   {
-    "id": 96,
+    "id": 86,
     "circle": "KARUR",
     "town": "karur",
     "substation": "ARAVAKURICHI 33/11 KV SS",
@@ -2066,7 +1868,7 @@
     "reason": "substation maintennace work"
   },
   {
-    "id": 97,
+    "id": 87,
     "circle": "KARUR",
     "town": "karur",
     "substation": "KARUNGALPATTY 33/11 KV SS",
@@ -2087,7 +1889,7 @@
     "reason": "substation maintennace work"
   },
   {
-    "id": 98,
+    "id": 88,
     "circle": "KARUR",
     "town": "karur",
     "substation": "SELLIVALASU 33/11 KV SS",
@@ -2110,7 +1912,7 @@
     "reason": "substation maintennace work"
   },
   {
-    "id": 99,
+    "id": 89,
     "circle": "KARUR",
     "town": "karur",
     "substation": "PALLAPATTI 110 KV",
@@ -2134,7 +1936,7 @@
     "reason": "substation maintennace work"
   },
   {
-    "id": 100,
+    "id": 90,
     "circle": "KARUR",
     "town": "karur",
     "substation": "CHINTHAMNIPATTY 110 KV SS",
@@ -2148,7 +1950,7 @@
     "reason": "substation maintennace work"
   },
   {
-    "id": 101,
+    "id": 91,
     "circle": "KARUR",
     "town": "karur",
     "substation": "KOSUR 33 KV SS",
@@ -2165,7 +1967,7 @@
     "reason": "substation maintennace work"
   },
   {
-    "id": 102,
+    "id": 92,
     "circle": "KARUR",
     "town": "karur",
     "substation": "PALAVIDUTHY  33 KV",
@@ -2193,7 +1995,7 @@
     "reason": "substation maintennace work"
   },
   {
-    "id": 103,
+    "id": 93,
     "circle": "KARUR",
     "town": "karur",
     "substation": "PANJAPATTY",
@@ -2221,7 +2023,7 @@
     "reason": "substation maintennace work"
   },
   {
-    "id": 104,
+    "id": 94,
     "circle": "KARUR",
     "town": "karur",
     "substation": "KANIYALAMPATTY",
@@ -2247,7 +2049,7 @@
     "reason": "substation maintennace work"
   },
   {
-    "id": 105,
+    "id": 95,
     "circle": "KARUR",
     "town": "karur",
     "substation": "110/33-11KV OTHAKADAI SS",
@@ -2270,7 +2072,7 @@
     "reason": "substation maintennace work"
   },
   {
-    "id": 106,
+    "id": 96,
     "circle": "KARUR",
     "town": "karur",
     "substation": "S.VELLALAPATTY",
@@ -2291,7 +2093,7 @@
     "reason": "substation maintennace work"
   },
   {
-    "id": 107,
+    "id": 97,
     "circle": "KARUR",
     "town": "karur",
     "substation": "UPPIDAMANGALAM 33/11 KV SS",
@@ -2312,7 +2114,7 @@
     "reason": "substation maintennace work"
   },
   {
-    "id": 108,
+    "id": 98,
     "circle": "KARUR",
     "town": "karur",
     "substation": "PULIYUR  110/33-11KV",
@@ -2340,7 +2142,7 @@
     "reason": "substation maintennace work"
   },
   {
-    "id": 109,
+    "id": 99,
     "circle": "KARUR",
     "town": "karur",
     "substation": "THALAPATTY",
@@ -2365,87 +2167,34 @@
     "reason": "substation maintennace work"
   },
   {
-    "id": 110,
+    "id": 100,
     "circle": "KRISHNAGIRI",
-    "town": "Kamandoddy",
-    "substation": "Kammandoddy 110/11 KV",
-    "feeder": "Kammandoddy 110/11 KV",
+    "town": "Krishnagiri",
+    "substation": "KRISHNAGIRI 110/33-11",
+    "feeder": "KRISHNAGIRI 110/33-11",
     "localities": [
-      "Kamandoddy",
-      "Koneripally",
-      "Pathakottai",
-      "Chinnakothur",
-      "Gangojikothur",
-      "Bathimadugu",
-      "Nallur",
-      "Theertham",
-      "Manavaranapalli",
-      "Nachikuppam",
-      "Sembarasanahalli",
-      "Basthalapally",
-      "Errahandahally",
-      "Bedepally",
-      "Chennapally"
+      "Krishnagiri Town",
+      "Rajaji Nagar",
+      "Housing Board phase 1 and 2",
+      "Collectorate",
+      "Oldpet",
+      "Kattinayanahalli",
+      "Govt. Arts College",
+      "K.R.P Dam",
+      "Sundekuppam",
+      "Gundalapatty",
+      "Katheri",
+      "Alapatty",
+      "Soolagunda",
+      "Mittapally"
     ],
-    "date": "2026-12-17",
+    "date": "2026-12-19",
     "fromTime": "10:00",
     "toTime": "15:00",
     "reason": "Maintenance work"
   },
   {
-    "id": 111,
-    "circle": "KRISHNAGIRI",
-    "town": "Shoolagiri",
-    "substation": "SHOOLAGIRI 110/33-11 KV SS",
-    "feeder": "SHOOLAGIRI 110/33-11 KV SS",
-    "localities": [
-      "Shoolagiri Town",
-      "Ulagam",
-      "Madharasanapally",
-      "Enusonai",
-      "Chinnar",
-      "Samalpallam",
-      "Beerpally",
-      "Bikkanapally",
-      "Kalingavaram",
-      "Simpletheradi"
-    ],
-    "date": "2026-12-17",
-    "fromTime": "10:00",
-    "toTime": "15:00",
-    "reason": "Maintenance work"
-  },
-  {
-    "id": 112,
-    "circle": "KRISHNAGIRI",
-    "town": "Pochampalli",
-    "substation": "POCHAMPALLI 110/ 33-11 KV SUB-STATION",
-    "feeder": "POCHAMPALLI 110/ 33-11 KV SUB-STATION",
-    "localities": [
-      "Pochampally",
-      "Barur",
-      "Keelkuppam",
-      "Thathampatty",
-      "Mallikkal",
-      "Karadiyur",
-      "Arasampatty",
-      "Puliyur",
-      "Parandapally",
-      "Kottapatty",
-      "Vadamalampatty",
-      "Pannandur",
-      "Manjamedu",
-      "Samandapatty",
-      "Pariyaparaiyur",
-      "Vandikarankottai"
-    ],
-    "date": "2026-12-17",
-    "fromTime": "10:00",
-    "toTime": "15:00",
-    "reason": "Maintenance work"
-  },
-  {
-    "id": 113,
+    "id": 101,
     "circle": "KRISHNAGIRI",
     "town": "Hosur",
     "substation": "HOSUR 110/33-11 KV SS",
@@ -2473,34 +2222,34 @@
     "reason": "Maintenance work"
   },
   {
-    "id": 114,
+    "id": 102,
     "circle": "KRISHNAGIRI",
-    "town": "Krishnagiri",
-    "substation": "KRISHNAGIRI 110/33-11",
-    "feeder": "KRISHNAGIRI 110/33-11",
+    "town": "Bargur",
+    "substation": "BARGUR 110/33/11KV",
+    "feeder": "BARGUR 110/33/11KV",
     "localities": [
-      "Krishnagiri Town",
-      "Rajaji Nagar",
-      "Housing Board phase 1 and 2",
-      "Collectorate",
-      "Oldpet",
-      "Kattinayanahalli",
-      "Govt. Arts College",
-      "K.R.P Dam",
-      "Sundekuppam",
-      "Gundalapatty",
-      "Katheri",
-      "Alapatty",
-      "Soolagunda",
-      "Mittapally"
+      "Bargur",
+      "Sipcot",
+      "Oppadhavadi",
+      "Varamalaigunda",
+      "Karakuppam",
+      "Kuruvinayanapalli",
+      "CHinnamattarapalli",
+      "Neralakuttai",
+      "Venkatasamudhiram",
+      "Varattanapalli",
+      "Kalikovil",
+      "Chinnattarapalli",
+      "Meduganapally",
+      "G.N.Mangalam"
     ],
-    "date": "2026-12-19",
+    "date": "2026-12-22",
     "fromTime": "10:00",
     "toTime": "15:00",
     "reason": "Maintenance work"
   },
   {
-    "id": 115,
+    "id": 103,
     "circle": "KRISHNAGIRI",
     "town": "Thogarapally",
     "substation": "Thogarapally 110/33KV",
@@ -2529,7 +2278,7 @@
     "reason": "Maintenance work"
   },
   {
-    "id": 116,
+    "id": 104,
     "circle": "KRISHNAGIRI",
     "town": "Penneswaramadam",
     "substation": "PENNESWARAMADAM 110/33-11 KV SS",
@@ -2558,102 +2307,16 @@
     "reason": "Maintenance work"
   },
   {
-    "id": 117,
-    "circle": "KRISHNAGIRI",
-    "town": "Bargur",
-    "substation": "BARGUR 110/33/11KV",
-    "feeder": "BARGUR 110/33/11KV",
-    "localities": [
-      "Bargur",
-      "Sipcot",
-      "Oppadhavadi",
-      "Varamalaigunda",
-      "Karakuppam",
-      "Kuruvinayanapalli",
-      "CHinnamattarapalli",
-      "Neralakuttai",
-      "Venkatasamudhiram",
-      "Varattanapalli",
-      "Kalikovil",
-      "Chinnattarapalli",
-      "Meduganapally",
-      "G.N.Mangalam"
-    ],
-    "date": "2026-12-22",
-    "fromTime": "10:00",
-    "toTime": "15:00",
-    "reason": "Maintenance work"
-  },
-  {
-    "id": 118,
+    "id": 105,
     "circle": "NAGAPATTINAM",
-    "town": "Thirukkuvalai",
-    "substation": "THIRUKUVALAI 110/11KV",
-    "feeder": "THIRUKUVALAI 110/11KV",
+    "town": "Kilvelur",
+    "substation": "Kilvelur 33/11KV",
+    "feeder": "Kilvelur 33/11KV",
     "localities": [
-      "Thirukkuvalai",
-      "Kolappadu",
+      "Kilvelur",
       "Thevur",
-      "(sattiyakudi)",
-      "Melapidagai",
-      "Thalanayar",
-      "Manali",
-      "Kolappadu",
-      "Katchanam"
-    ],
-    "date": "2026-12-17",
-    "fromTime": "09:00",
-    "toTime": "17:00",
-    "reason": "Maintanance"
-  },
-  {
-    "id": 119,
-    "circle": "NAGAPATTINAM",
-    "town": "Kuthalam",
-    "substation": "KUTTALAM 33/11KV",
-    "feeder": "KUTTALAM 33/11KV",
-    "localities": [
-      "KuthalamTown-I",
-      "Arayapuram",
-      "Mathirimangalam"
-    ],
-    "date": "2026-12-17",
-    "fromTime": "09:00",
-    "toTime": "17:00",
-    "reason": "Maintanance"
-  },
-  {
-    "id": 120,
-    "circle": "NAGAPATTINAM",
-    "town": "Kadalangudi",
-    "substation": "KADALANGUDI  230/110 KV SS",
-    "feeder": "KADALANGUDI  230/110 KV SS",
-    "localities": [
-      "Kuttalam",
-      "Cholampettai",
-      "Murugamangalam",
-      "Kstherabalapuram",
-      "230 KVSS",
-      "Alangudy",
       "CWSS",
-      "Kuthalam"
-    ],
-    "date": "2026-12-17",
-    "fromTime": "09:00",
-    "toTime": "17:00",
-    "reason": "Maintanance"
-  },
-  {
-    "id": 121,
-    "circle": "NAGAPATTINAM",
-    "town": "Velankanni",
-    "substation": "VELANKANNI 33/11 KV",
-    "feeder": "VELANKANNI 33/11 KV",
-    "localities": [
-      "P.R.Puram",
-      "Velankanni",
-      "Town-I",
-      "Gramaththumedu"
+      "Aliyur"
     ],
     "date": "2026-12-19",
     "fromTime": "09:00",
@@ -2661,7 +2324,24 @@
     "reason": "Maintanance"
   },
   {
-    "id": 122,
+    "id": 106,
+    "circle": "NAGAPATTINAM",
+    "town": "Nagapattinam",
+    "substation": "NAGAI URBAN  33/11 KV",
+    "feeder": "NAGAI URBAN  33/11 KV",
+    "localities": [
+      "Dharga",
+      "Hospital",
+      "Vangaramavady",
+      "Collectorate"
+    ],
+    "date": "2026-12-19",
+    "fromTime": "09:00",
+    "toTime": "17:00",
+    "reason": "Maintanance"
+  },
+  {
+    "id": 107,
     "circle": "NAGAPATTINAM",
     "town": "Nagapattinam",
     "substation": "NAGAPPATTINAM 110 KV",
@@ -2686,16 +2366,16 @@
     "reason": "Maintanance"
   },
   {
-    "id": 123,
+    "id": 108,
     "circle": "NAGAPATTINAM",
-    "town": "Kilvelur",
-    "substation": "Kilvelur 33/11KV",
-    "feeder": "Kilvelur 33/11KV",
+    "town": "Velankanni",
+    "substation": "VELANKANNI 33/11 KV",
+    "feeder": "VELANKANNI 33/11 KV",
     "localities": [
-      "Kilvelur",
-      "Thevur",
-      "CWSS",
-      "Aliyur"
+      "P.R.Puram",
+      "Velankanni",
+      "Town-I",
+      "Gramaththumedu"
     ],
     "date": "2026-12-19",
     "fromTime": "09:00",
@@ -2703,24 +2383,7 @@
     "reason": "Maintanance"
   },
   {
-    "id": 124,
-    "circle": "NAGAPATTINAM",
-    "town": "Nagapattinam",
-    "substation": "NAGAI URBAN  33/11 KV",
-    "feeder": "NAGAI URBAN  33/11 KV",
-    "localities": [
-      "Dharga",
-      "Hospital",
-      "Vangaramavady",
-      "Collectorate"
-    ],
-    "date": "2026-12-19",
-    "fromTime": "09:00",
-    "toTime": "17:00",
-    "reason": "Maintanance"
-  },
-  {
-    "id": 125,
+    "id": 109,
     "circle": "NAGAPATTINAM",
     "town": "Kidarankondan",
     "substation": "KIDARANKONDAN 110/11 KV",
@@ -2739,7 +2402,7 @@
     "reason": "Maintanance"
   },
   {
-    "id": 126,
+    "id": 110,
     "circle": "NAGAPATTINAM",
     "town": "Poraiyar",
     "substation": "PORAIYAR 110/33/11 KV",
@@ -2759,25 +2422,7 @@
     "reason": "Maintanance"
   },
   {
-    "id": 127,
-    "circle": "PERAMBALUR",
-    "town": "Perambalur",
-    "substation": "PERAMBALUR  230 KV SS",
-    "feeder": "PERAMBALUR  230 KV SS",
-    "localities": [
-      "Aranarai",
-      "Rural",
-      "ELAMBALUR",
-      "Min nagar",
-      "Palakarai"
-    ],
-    "date": "2026-12-17",
-    "fromTime": "09:00",
-    "toTime": "14:00",
-    "reason": "Maintenance work"
-  },
-  {
-    "id": 128,
+    "id": 111,
     "circle": "PERAMBALUR",
     "town": "Pudukurichy",
     "substation": "PUDHUKURICHI 110/22 KV SS",
@@ -2795,7 +2440,7 @@
     "reason": "Maintenance work"
   },
   {
-    "id": 129,
+    "id": 112,
     "circle": "PERAMBALUR",
     "town": "ARIYALUR",
     "substation": "ARIYALUR  110/33-11 KV SS",
@@ -2813,7 +2458,7 @@
     "reason": "Maintenance work"
   },
   {
-    "id": 130,
+    "id": 113,
     "circle": "PERAMBALUR",
     "town": "THENOOR",
     "substation": "110/33KV THENUR SS",
@@ -2827,7 +2472,7 @@
     "reason": "Maintenance work"
   },
   {
-    "id": 131,
+    "id": 114,
     "circle": "PERAMBALUR",
     "town": "KEELAPERAMBALUR",
     "substation": "KEELPERAMBALUR 33 KV",
@@ -2841,7 +2486,7 @@
     "reason": "Maintenance work"
   },
   {
-    "id": 132,
+    "id": 115,
     "circle": "PERAMBALUR",
     "town": "POYYATHANALLUR",
     "substation": "33/11KV POYYATHANALLUR",
@@ -2858,7 +2503,7 @@
     "reason": "Maintenance work"
   },
   {
-    "id": 133,
+    "id": 116,
     "circle": "PERAMBALUR",
     "town": "THELUR",
     "substation": "THELUR",
@@ -2876,7 +2521,7 @@
     "reason": "Maintenance work"
   },
   {
-    "id": 134,
+    "id": 117,
     "circle": "PERAMBALUR",
     "town": "SENDURAI",
     "substation": "SENDURAI 33 KV",
@@ -2894,7 +2539,7 @@
     "reason": "Maintenance work"
   },
   {
-    "id": 135,
+    "id": 118,
     "circle": "PERAMBALUR",
     "town": "UDAYARPALAYAM",
     "substation": "UDAYARPALAYAM 33/ 11 KV SS",
@@ -2911,7 +2556,7 @@
     "reason": "Maintenance work"
   },
   {
-    "id": 136,
+    "id": 119,
     "circle": "PERAMBALUR",
     "town": "KAIKALATHUR",
     "substation": "110/22 KV KAIKALATHUR SS",
@@ -2925,7 +2570,7 @@
     "reason": "Maintenance work"
   },
   {
-    "id": 137,
+    "id": 120,
     "circle": "PERAMBALUR",
     "town": "Periyakarukai",
     "substation": "33/11KV PERIYAKARUKKAI SS",
@@ -2939,7 +2584,7 @@
     "reason": "Maintenance work"
   },
   {
-    "id": 138,
+    "id": 121,
     "circle": "PERAMBALUR",
     "town": "Andimadam",
     "substation": "ANDIMADAM 110 KV",
@@ -2953,7 +2598,7 @@
     "reason": "Maintenance work"
   },
   {
-    "id": 139,
+    "id": 122,
     "circle": "PERAMBALUR",
     "town": "Ayyur",
     "substation": "AYYUR 33 KV",
@@ -2971,7 +2616,7 @@
     "reason": "Maintenance work"
   },
   {
-    "id": 140,
+    "id": 123,
     "circle": "PERAMBALUR",
     "town": "A.METTUR",
     "substation": "A.METTUR 110/22 KV SS",
@@ -2989,7 +2634,7 @@
     "reason": "Maintenance work"
   },
   {
-    "id": 141,
+    "id": 124,
     "circle": "PERAMBALUR",
     "town": "Olaiyur",
     "substation": "OLAIYUR (UM)",
@@ -3005,7 +2650,7 @@
     "reason": "Maintenance work"
   },
   {
-    "id": 142,
+    "id": 125,
     "circle": "PERAMBALUR",
     "town": "Elanthaikkulam",
     "substation": "110/22KV ELANDAIKUDAM SS",
@@ -3022,147 +2667,7 @@
     "reason": "Maintenance work"
   },
   {
-    "id": 143,
-    "circle": "PUDUKKOTTAI",
-    "town": "Pudukkottai",
-    "substation": "NAGUDY 110 KV",
-    "feeder": "NAGUDY 110 KV",
-    "localities": [
-      "Nagudy entire area"
-    ],
-    "date": "2026-12-17",
-    "fromTime": "10:00",
-    "toTime": "15:00",
-    "reason": "Monthly Maintenance work"
-  },
-  {
-    "id": 144,
-    "circle": "PUDUKKOTTAI",
-    "town": "Pudukkottai",
-    "substation": "KUNNANDARKOIL 33 KV",
-    "feeder": "KUNNANDARKOIL 33 KV",
-    "localities": [
-      "Kunnandarkoil entire area"
-    ],
-    "date": "2026-12-17",
-    "fromTime": "10:00",
-    "toTime": "15:00",
-    "reason": "Monthly Maintenance work"
-  },
-  {
-    "id": 145,
-    "circle": "PUDUKKOTTAI",
-    "town": "Pudukkottai",
-    "substation": "AVUDAYARKOIL (UM) 33 KV",
-    "feeder": "AVUDAYARKOIL (UM) 33 KV",
-    "localities": [
-      "Avudaiyarkoil entire area"
-    ],
-    "date": "2026-12-17",
-    "fromTime": "10:00",
-    "toTime": "15:00",
-    "reason": "Monthly Maintenance work"
-  },
-  {
-    "id": 146,
-    "circle": "PUDUKKOTTAI",
-    "town": "Pudukkottai",
-    "substation": "AMARADAKKI 33/11 KV UM SS",
-    "feeder": "AMARADAKKI 33/11 KV UM SS",
-    "localities": [
-      "Amaradakki entire area"
-    ],
-    "date": "2026-12-17",
-    "fromTime": "10:00",
-    "toTime": "15:00",
-    "reason": "Monthly Maintenance work"
-  },
-  {
-    "id": 147,
-    "circle": "PUDUKKOTTAI",
-    "town": "Pudukkottai",
-    "substation": "VALLAVARI 33/11 KV",
-    "feeder": "VALLAVARI 33/11 KV",
-    "localities": [
-      "Vallavari entire area"
-    ],
-    "date": "2026-12-17",
-    "fromTime": "10:00",
-    "toTime": "15:00",
-    "reason": "Monthly Maintenance work"
-  },
-  {
-    "id": 148,
-    "circle": "PUDUKKOTTAI",
-    "town": "Pudukkottai",
-    "substation": "KODIKULAM 110/33-11 KV",
-    "feeder": "KODIKULAM 110/33-11 KV",
-    "localities": [
-      "kodikulam entire area"
-    ],
-    "date": "2026-12-17",
-    "fromTime": "10:00",
-    "toTime": "15:00",
-    "reason": "Monthly Maintenance work"
-  },
-  {
-    "id": 149,
-    "circle": "PUDUKKOTTAI",
-    "town": "Pudukkottai",
-    "substation": "PUNALKULAM",
-    "feeder": "PUNALKULAM",
-    "localities": [
-      "Punalkulam entire area"
-    ],
-    "date": "2026-12-17",
-    "fromTime": "10:00",
-    "toTime": "15:00",
-    "reason": "Monthly Maintenance work"
-  },
-  {
-    "id": 150,
-    "circle": "PUDUKKOTTAI",
-    "town": "Pudukkottai",
-    "substation": "SIPCOT 110/33-22 KV",
-    "feeder": "SIPCOT 110/33-22 KV",
-    "localities": [
-      "Sipcot Entire area"
-    ],
-    "date": "2026-12-19",
-    "fromTime": "10:00",
-    "toTime": "15:00",
-    "reason": "Monthly Maintenance work"
-  },
-  {
-    "id": 151,
-    "circle": "PUDUKKOTTAI",
-    "town": "Pudukkottai",
-    "substation": "THIRUMAYAM 110 KV",
-    "feeder": "THIRUMAYAM 110 KV",
-    "localities": [
-      "Thirumayam entire area"
-    ],
-    "date": "2026-12-19",
-    "fromTime": "10:00",
-    "toTime": "15:00",
-    "reason": "Monthly Maintenance work"
-  },
-  {
-    "id": 152,
-    "circle": "PUDUKKOTTAI",
-    "town": "Pudukkottai",
-    "substation": "T.NALLUR 110 KV",
-    "feeder": "T.NALLUR 110 KV",
-    "localities": [
-      "T.Nallur entire area"
-    ],
-    "date": "2026-12-19",
-    "fromTime": "10:00",
-    "toTime": "15:00",
-    "reason": "Monthly Maintenance work"
-  },
-  {
-    "id": 153,
+    "id": 126,
     "circle": "PUDUKKOTTAI",
     "town": "Pudukkottai",
     "substation": "ANNAPANNAI 33/11 KV UM",
@@ -3176,7 +2681,21 @@
     "reason": "Monthly Maintenance work"
   },
   {
-    "id": 154,
+    "id": 127,
+    "circle": "PUDUKKOTTAI",
+    "town": "Pudukkottai",
+    "substation": "SIPCOT 110/33-22 KV",
+    "feeder": "SIPCOT 110/33-22 KV",
+    "localities": [
+      "Sipcot Entire area"
+    ],
+    "date": "2026-12-19",
+    "fromTime": "10:00",
+    "toTime": "15:00",
+    "reason": "Monthly Maintenance work"
+  },
+  {
+    "id": 128,
     "circle": "PUDUKKOTTAI",
     "town": "Pudukkottai",
     "substation": "ANNAVASAL 33/11KV",
@@ -3190,7 +2709,35 @@
     "reason": "Monthly Maintenance work"
   },
   {
-    "id": 155,
+    "id": 129,
+    "circle": "PUDUKKOTTAI",
+    "town": "Pudukkottai",
+    "substation": "T.NALLUR 110 KV",
+    "feeder": "T.NALLUR 110 KV",
+    "localities": [
+      "T.Nallur entire area"
+    ],
+    "date": "2026-12-19",
+    "fromTime": "10:00",
+    "toTime": "15:00",
+    "reason": "Monthly Maintenance work"
+  },
+  {
+    "id": 130,
+    "circle": "PUDUKKOTTAI",
+    "town": "Pudukkottai",
+    "substation": "THIRUMAYAM 110 KV",
+    "feeder": "THIRUMAYAM 110 KV",
+    "localities": [
+      "Thirumayam entire area"
+    ],
+    "date": "2026-12-19",
+    "fromTime": "10:00",
+    "toTime": "15:00",
+    "reason": "Monthly Maintenance work"
+  },
+  {
+    "id": 131,
     "circle": "PUDUKKOTTAI",
     "town": "Pudukkottai",
     "substation": "ALANGUDI 110 KV",
@@ -3204,7 +2751,7 @@
     "reason": "Monthly Maintenance work"
   },
   {
-    "id": 156,
+    "id": 132,
     "circle": "PUDUKKOTTAI",
     "town": "Pudukkottai",
     "substation": "VADAKADU",
@@ -3218,7 +2765,7 @@
     "reason": "Monthly Maintenance work"
   },
   {
-    "id": 157,
+    "id": 133,
     "circle": "PUDUKKOTTAI",
     "town": "Pudukkottai",
     "substation": "MALAIYUR",
@@ -3232,7 +2779,63 @@
     "reason": "Monthly Maintenance work"
   },
   {
-    "id": 158,
+    "id": 134,
+    "circle": "PUDUKKOTTAI",
+    "town": "Pudukkottai",
+    "substation": "GANDARVAKOTTAI",
+    "feeder": "GANDARVAKOTTAI",
+    "localities": [
+      "Gandarvakkottai entire area"
+    ],
+    "date": "2026-12-29",
+    "fromTime": "10:00",
+    "toTime": "15:00",
+    "reason": "Monthly Maintenance work"
+  },
+  {
+    "id": 135,
+    "circle": "PUDUKKOTTAI",
+    "town": "Pudukkottai",
+    "substation": "Gandarvakkottai (PUDUPATTY) 33/11 KV UM SS",
+    "feeder": "Gandarvakkottai (PUDUPATTY) 33/11 KV UM SS",
+    "localities": [
+      "Gandarvakkottai pudupatty  entire area"
+    ],
+    "date": "2026-12-29",
+    "fromTime": "10:00",
+    "toTime": "15:00",
+    "reason": "Monthly Maintenance work"
+  },
+  {
+    "id": 136,
+    "circle": "PUDUKKOTTAI",
+    "town": "Pudukkottai",
+    "substation": "Old Gandarvakottai",
+    "feeder": "Old Gandarvakottai",
+    "localities": [
+      "old Gandarvakkottai entire area"
+    ],
+    "date": "2026-12-29",
+    "fromTime": "10:00",
+    "toTime": "15:00",
+    "reason": "Monthly Maintenance work"
+  },
+  {
+    "id": 137,
+    "circle": "PUDUKKOTTAI",
+    "town": "Pudukkottai",
+    "substation": "MANGALAKOIL 33/11 KV SS",
+    "feeder": "MANGALAKOIL 33/11 KV SS",
+    "localities": [
+      "Mangalakoil entire area"
+    ],
+    "date": "2026-12-29",
+    "fromTime": "10:00",
+    "toTime": "15:00",
+    "reason": "Monthly Maintenance work"
+  },
+  {
+    "id": 138,
     "circle": "PUDUKKOTTAI",
     "town": "Pudukkottai",
     "substation": "PUDUKOTTAI (URBAN) 110/22KV SS",
@@ -3250,155 +2853,27 @@
     "reason": "Monthly Maintenance work"
   },
   {
-    "id": 159,
-    "circle": "PUDUKKOTTAI",
-    "town": "Pudukkottai",
-    "substation": "MANGALAKOIL 33/11 KV SS",
-    "feeder": "MANGALAKOIL 33/11 KV SS",
-    "localities": [
-      "Mangalakoil entire area"
-    ],
-    "date": "2026-12-29",
-    "fromTime": "10:00",
-    "toTime": "15:00",
-    "reason": "Monthly Maintenance work"
-  },
-  {
-    "id": 160,
-    "circle": "PUDUKKOTTAI",
-    "town": "Pudukkottai",
-    "substation": "Old Gandarvakottai",
-    "feeder": "Old Gandarvakottai",
-    "localities": [
-      "old Gandarvakkottai entire area"
-    ],
-    "date": "2026-12-29",
-    "fromTime": "10:00",
-    "toTime": "15:00",
-    "reason": "Monthly Maintenance work"
-  },
-  {
-    "id": 161,
-    "circle": "PUDUKKOTTAI",
-    "town": "Pudukkottai",
-    "substation": "Gandarvakkottai (PUDUPATTY) 33/11 KV UM SS",
-    "feeder": "Gandarvakkottai (PUDUPATTY) 33/11 KV UM SS",
-    "localities": [
-      "Gandarvakkottai pudupatty  entire area"
-    ],
-    "date": "2026-12-29",
-    "fromTime": "10:00",
-    "toTime": "15:00",
-    "reason": "Monthly Maintenance work"
-  },
-  {
-    "id": 162,
-    "circle": "PUDUKKOTTAI",
-    "town": "Pudukkottai",
-    "substation": "GANDARVAKOTTAI",
-    "feeder": "GANDARVAKOTTAI",
-    "localities": [
-      "Gandarvakkottai entire area"
-    ],
-    "date": "2026-12-29",
-    "fromTime": "10:00",
-    "toTime": "15:00",
-    "reason": "Monthly Maintenance work"
-  },
-  {
-    "id": 163,
+    "id": 139,
     "circle": "SALEM",
     "town": "East",
-    "substation": "HASTHAMPATTY SS",
-    "feeder": "REDDIYUR",
+    "substation": "UDAYAPATTY 110 KV",
+    "feeder": "K.N.COLONY",
     "localities": [
-      "periyan vattam",
-      "kuttai thuru",
-      "Nagaramalai aadivaram",
-      "Mollapattiyan vattam",
-      "E.B.colony",
-      "Sivaya nagar",
-      "NDSnagar",
-      "Rettiyur mariamman kovil."
+      "Ammapettai colony",
+      "Uzhavar sandhai",
+      "Srinivasa Theatre",
+      "Mariappan nagar",
+      "Thiagi Natesan street3-4",
+      "MGR nagar1&2",
+      "Gavesh College paguthi"
     ],
-    "date": "2026-12-17",
+    "date": "2026-12-18",
     "fromTime": "10:00",
     "toTime": "15:00",
     "reason": "feeder maintenance"
   },
   {
-    "id": 164,
-    "circle": "SALEM",
-    "town": "Attur",
-    "substation": "THALAIVASAL 110 KV",
-    "feeder": "THALAIVASAL 110 KV",
-    "localities": [
-      "Puliyankuruchi",
-      "Manivilundan",
-      "Unathur",
-      "Iluppanatham",
-      "Sathapady",
-      "Veppampoondi",
-      "Rasi"
-    ],
-    "date": "2026-12-17",
-    "fromTime": "10:00",
-    "toTime": "15:00",
-    "reason": "SS and feeder maintenance"
-  },
-  {
-    "id": 165,
-    "circle": "SALEM",
-    "town": "Gangavally",
-    "substation": "THADAVOOR 110 KV",
-    "feeder": "THADAVOOR 110 KV",
-    "localities": [
-      "Naduvalur",
-      "Punalvasal",
-      "East Rajapalaym",
-      "Pinnanur",
-      "Edapady",
-      "Kanavaikadu"
-    ],
-    "date": "2026-12-17",
-    "fromTime": "10:00",
-    "toTime": "15:00",
-    "reason": "SS and feeder maintenance"
-  },
-  {
-    "id": 166,
-    "circle": "THANJAVUR",
-    "town": "veerakudy",
-    "substation": "110/33-11 KV VEERAKUDI SS",
-    "feeder": "110/33-11 KV VEERAKUDI SS",
-    "localities": [
-      "Veerakudi"
-    ],
-    "date": "2026-12-17",
-    "fromTime": "09:00",
-    "toTime": "15:00",
-    "reason": "Monthly maintenance,"
-  },
-  {
-    "id": 167,
-    "circle": "THANJAVUR",
-    "town": "Thanjavur Grid SS 11kv side",
-    "substation": "THANJAVUR 110 KV",
-    "feeder": "THANJAVUR 110 KV",
-    "localities": [
-      "Thanjavur",
-      "Eswarinagar",
-      "Medicalcollage",
-      "New busstand",
-      "Chinthamani."
-    ],
-    "date": "2026-12-17",
-    "fromTime": "09:00",
-    "toTime": "15:00",
-    "reason": "Monthly maintenance,"
-  },
-  {
-    "id": 168,
+    "id": 140,
     "circle": "THANJAVUR",
     "town": "Eachankottai,Thuraiyur",
     "substation": "EACHANKOTTAI 110 KV",
@@ -3413,7 +2888,7 @@
     "reason": "Monthly maintenance,"
   },
   {
-    "id": 169,
+    "id": 141,
     "circle": "THANJAVUR",
     "town": "Pattukottai",
     "substation": "PATTUKOTTAI 110/11 KV",
@@ -3428,7 +2903,7 @@
     "reason": "Monthly maintenance,"
   },
   {
-    "id": 170,
+    "id": 142,
     "circle": "THANJAVUR",
     "town": "Mullukudi,Kurichy.",
     "substation": "MULLUKUDI 110 KV SS",
@@ -3444,22 +2919,24 @@
     "reason": "Monthly maintenance,"
   },
   {
-    "id": 171,
+    "id": 143,
     "circle": "THANJAVUR",
-    "town": "Pattukottai urban",
-    "substation": "PATTUKOTTAI 110/11 KV",
-    "feeder": "PATTUKOTTAI 110/11 KV",
+    "town": "Orathanadu 33kv only",
+    "substation": "ORATHANADU 33/11 KV (IDPS)",
+    "feeder": "ORATHANADU 33/11 KV (IDPS)",
     "localities": [
-      "Pattukottai TOWN",
-      "Thuvarankurichi."
+      "Orathanadu 33kv ratio only",
+      "town",
+      "pudur",
+      "karukkadipatty."
     ],
     "date": "2026-12-19",
     "fromTime": "09:00",
-    "toTime": "15:02",
+    "toTime": "15:00",
     "reason": "Monthly maintenance,"
   },
   {
-    "id": 172,
+    "id": 144,
     "circle": "THANJAVUR",
     "town": "Thanjavur Grid SS 33kv only",
     "substation": "THANJAVUR 110 KV",
@@ -3477,16 +2954,14 @@
     "reason": "Monthly maintenance,"
   },
   {
-    "id": 173,
+    "id": 145,
     "circle": "THANJAVUR",
-    "town": "Orathanadu 33kv only",
-    "substation": "ORATHANADU 33/11 KV (IDPS)",
-    "feeder": "ORATHANADU 33/11 KV (IDPS)",
+    "town": "Kumbakonam Urban",
+    "substation": "KUMBAKONAM",
+    "feeder": "KUMBAKONAM",
     "localities": [
-      "Orathanadu 33kv ratio only",
-      "town",
-      "pudur",
-      "karukkadipatty."
+      "Kumbakonam Urban",
+      "Rajanthottam"
     ],
     "date": "2026-12-19",
     "fromTime": "09:00",
@@ -3494,23 +2969,22 @@
     "reason": "Monthly maintenance,"
   },
   {
-    "id": 174,
+    "id": 146,
     "circle": "THANJAVUR",
-    "town": "Thirukkattupalli",
-    "substation": "THIRUKATTUPALLI",
-    "feeder": "THIRUKATTUPALLI",
+    "town": "Pattukottai urban",
+    "substation": "PATTUKOTTAI 110/11 KV",
+    "feeder": "PATTUKOTTAI 110/11 KV",
     "localities": [
-      "Thirukkattupalli",
-      "kallanai",
-      "ammpathumel nagaram."
+      "Pattukottai TOWN",
+      "Thuvarankurichi."
     ],
     "date": "2026-12-19",
     "fromTime": "09:00",
-    "toTime": "15:00",
+    "toTime": "15:02",
     "reason": "Monthly maintenance,"
   },
   {
-    "id": 175,
+    "id": 147,
     "circle": "THANJAVUR",
     "town": "Thirumalaisamuthiram",
     "substation": "THIRUMALAISAMUTHIRAM 110 KV SS",
@@ -3527,14 +3001,15 @@
     "reason": "Monthly maintenance,"
   },
   {
-    "id": 176,
+    "id": 148,
     "circle": "THANJAVUR",
-    "town": "Kumbakonam Urban",
-    "substation": "KUMBAKONAM",
-    "feeder": "KUMBAKONAM",
+    "town": "Thirukkattupalli",
+    "substation": "THIRUKATTUPALLI",
+    "feeder": "THIRUKATTUPALLI",
     "localities": [
-      "Kumbakonam Urban",
-      "Rajanthottam"
+      "Thirukkattupalli",
+      "kallanai",
+      "ammpathumel nagaram."
     ],
     "date": "2026-12-19",
     "fromTime": "09:00",
@@ -3542,7 +3017,7 @@
     "reason": "Monthly maintenance,"
   },
   {
-    "id": 177,
+    "id": 149,
     "circle": "THANJAVUR",
     "town": "Madukkur,Thamarankottai",
     "substation": "MADUKKUR 110 KV",
@@ -3557,7 +3032,7 @@
     "reason": "Monthly maintenance,"
   },
   {
-    "id": 178,
+    "id": 150,
     "circle": "THANJAVUR",
     "town": "Adirampattinam",
     "substation": "110/11 KV Adhirampattinam SS",
@@ -3572,7 +3047,7 @@
     "reason": "Monthly maintenance,"
   },
   {
-    "id": 179,
+    "id": 151,
     "circle": "THANJAVUR",
     "town": "POONDI",
     "substation": "POONDI 110/33-11 KV SUB-STATION",
@@ -3588,7 +3063,21 @@
     "reason": "Monthly maintenance,"
   },
   {
-    "id": 180,
+    "id": 152,
+    "circle": "THANJAVUR",
+    "town": "Sakkottai",
+    "substation": "SAKKOTTAI 110 KV SS",
+    "feeder": "SAKKOTTAI 110 KV SS",
+    "localities": [
+      "Sakkottai"
+    ],
+    "date": "2026-12-23",
+    "fromTime": "09:00",
+    "toTime": "15:00",
+    "reason": "Monthly maintenance,"
+  },
+  {
+    "id": 153,
     "circle": "THANJAVUR",
     "town": "Ayyampettai,",
     "substation": "AYYAMPETTAI 110KV SS",
@@ -3603,21 +3092,7 @@
     "reason": "Monthly maintenance,"
   },
   {
-    "id": 181,
-    "circle": "THANJAVUR",
-    "town": "Sakkottai",
-    "substation": "SAKKOTTAI 110 KV SS",
-    "feeder": "SAKKOTTAI 110 KV SS",
-    "localities": [
-      "Sakkottai"
-    ],
-    "date": "2026-12-23",
-    "fromTime": "09:00",
-    "toTime": "15:00",
-    "reason": "Monthly maintenance,"
-  },
-  {
-    "id": 182,
+    "id": 154,
     "circle": "THANJAVUR",
     "town": "Uranipuram 33kv only",
     "substation": "110/33-11 KV URANIPURAM SS",
@@ -3633,7 +3108,7 @@
     "reason": "Monthly maintenance,"
   },
   {
-    "id": 183,
+    "id": 155,
     "circle": "THANJAVUR",
     "town": "Thirukkanoorpatty",
     "substation": "THIRUKANNURPATTY",
@@ -3648,7 +3123,7 @@
     "reason": "Monthly maintenance,"
   },
   {
-    "id": 184,
+    "id": 156,
     "circle": "THANJAVUR",
     "town": "Karambayam",
     "substation": "Karambayam 110/33/11  KV SS",
@@ -3664,7 +3139,23 @@
     "reason": "Monthly maintenance,"
   },
   {
-    "id": 185,
+    "id": 157,
+    "circle": "THANJAVUR",
+    "town": "Peravoorani",
+    "substation": "PERAVURANI",
+    "feeder": "PERAVURANI",
+    "localities": [
+      "peravoorani",
+      "Perumagalur",
+      "Thiruchitrambalam"
+    ],
+    "date": "2026-12-30",
+    "fromTime": "09:00",
+    "toTime": "15:00",
+    "reason": "Monthly maintenance,"
+  },
+  {
+    "id": 158,
     "circle": "THANJAVUR",
     "town": "Minnagar,",
     "substation": "MINNAGAR",
@@ -3681,156 +3172,44 @@
     "reason": "Monthly maintenance,"
   },
   {
-    "id": 186,
-    "circle": "THANJAVUR",
-    "town": "Peravoorani",
-    "substation": "PERAVURANI",
-    "feeder": "PERAVURANI",
-    "localities": [
-      "peravoorani",
-      "Perumagalur",
-      "Thiruchitrambalam"
-    ],
-    "date": "2026-12-30",
-    "fromTime": "09:00",
-    "toTime": "15:00",
-    "reason": "Monthly maintenance,"
-  },
-  {
-    "id": 187,
-    "circle": "THENI",
-    "town": "K.Vilakku",
-    "substation": "Gandamanur Vilakku 110/22KV SS",
-    "feeder": "Gandamanur Vilakku 110/22KV SS",
-    "localities": [
-      "Pirathukaranpatty",
-      "Thirumalapuram",
-      "Annamill and its surrounding areas"
-    ],
-    "date": "2026-12-17",
-    "fromTime": "10:00",
-    "toTime": "15:00",
-    "reason": "Maintenance Works"
-  },
-  {
-    "id": 188,
+    "id": 159,
     "circle": "TIRUPATTUR",
-    "town": "Alangayam",
-    "substation": "ALANGAYAM 110 KV",
-    "feeder": "ALANGAYAM 110 KV",
+    "town": "Kunichi",
+    "substation": "KUNICHI 33/11 KV",
+    "feeder": "KUNICHI 33/11 KV",
     "localities": [
-      "Alangayam town",
-      "Jawadhu",
-      "Poongulam",
-      "Irunapattu",
-      "Nimmiyambattu"
+      "kunichi",
+      "Sundaramapalli",
+      "chinna Kannalapatty",
+      "Pariyakannalapatty",
+      "Aravamatrapally",
+      "Badanavadi",
+      "Lakkinayakanpatty",
+      "Su.Pallipattu",
+      "Aravamatrapalli"
     ],
-    "date": "2026-12-17",
+    "date": "2026-12-18",
     "fromTime": "10:00",
     "toTime": "15:00",
     "reason": "Maintenance"
   },
   {
-    "id": 189,
+    "id": 160,
     "circle": "TIRUPATTUR",
-    "town": "Kavalur",
-    "substation": "KAVALUR 33 KV",
-    "feeder": "KAVALUR 33 KV",
+    "town": "Koratty",
+    "substation": "KORATTY 110/33 KV SS",
+    "feeder": "KORATTY 110/33 KV SS",
     "localities": [
-      "Kavalur Observatory"
+      "Koratty",
+      "Kunichi"
     ],
-    "date": "2026-12-17",
+    "date": "2026-12-18",
     "fromTime": "10:00",
     "toTime": "15:00",
     "reason": "Maintenance"
   },
   {
-    "id": 190,
-    "circle": "TIRUPATTUR",
-    "town": "Vaniyambadi",
-    "substation": "VANIYAMBADI 110 KV",
-    "feeder": "VANIYAMBADI 110 KV",
-    "localities": [
-      "Vaniyambdai Town",
-      "Kothakottai",
-      "Devasithanam",
-      "Perumalpattai",
-      "Jain college",
-      "Elagiri Hills",
-      "Vanitech",
-      "New Town",
-      "cutchery road"
-    ],
-    "date": "2026-12-17",
-    "fromTime": "10:00",
-    "toTime": "15:00",
-    "reason": "Maintenance"
-  },
-  {
-    "id": 191,
-    "circle": "TIRUPATTUR",
-    "town": "Kethandapatty",
-    "substation": "KETHANDAPATTY 33 KV",
-    "feeder": "KETHANDAPATTY 33 KV",
-    "localities": [
-      "Kethandapatty",
-      "Kaveripattu",
-      "Elarapatty",
-      "Athurkuppam",
-      "Thekkupet",
-      "Mallagunda",
-      "Kodayanchi",
-      "Ambalur",
-      "Ramanaickenpet",
-      "Nekkunthi",
-      "Chinnamottur",
-      "Periyamottur"
-    ],
-    "date": "2026-12-17",
-    "fromTime": "10:00",
-    "toTime": "15:00",
-    "reason": "Maintenance"
-  },
-  {
-    "id": 192,
-    "circle": "TIRUPATTUR",
-    "town": "Thimmampet",
-    "substation": "Thimmampet 33/11 KV SS",
-    "feeder": "Thimmampet 33/11 KV SS",
-    "localities": [
-      "Thimmampetti",
-      "Narayanpuram",
-      "Pullur",
-      "Pallathur",
-      "Thumberi",
-      "Thekupattu"
-    ],
-    "date": "2026-12-17",
-    "fromTime": "10:00",
-    "toTime": "15:00",
-    "reason": "Maintenance"
-  },
-  {
-    "id": 193,
-    "circle": "TIRUPATTUR",
-    "town": "Mittur",
-    "substation": "MITTUR 33/11 KVSS",
-    "feeder": "MITTUR 33/11 KVSS",
-    "localities": [
-      "Mittur",
-      "jalthi",
-      "Andiyappanur",
-      "lalapattai",
-      "Kurumpatti",
-      "Balappalnatham"
-    ],
-    "date": "2026-12-17",
-    "fromTime": "10:00",
-    "toTime": "15:00",
-    "reason": "Maintenance"
-  },
-  {
-    "id": 194,
+    "id": 161,
     "circle": "TIRUPATTUR",
     "town": "Koratty",
     "substation": "KORATTY 33 KV",
@@ -3858,55 +3237,23 @@
     "reason": "Maintenance"
   },
   {
-    "id": 195,
+    "id": 162,
     "circle": "TIRUPATTUR",
-    "town": "Kunichi",
-    "substation": "KUNICHI 33/11 KV",
-    "feeder": "KUNICHI 33/11 KV",
+    "town": "Kurisilapet",
+    "substation": "KURUSILAPET 33 KV",
+    "feeder": "KURUSILAPET 33 KV",
     "localities": [
-      "kunichi",
-      "Sundaramapalli",
-      "chinna Kannalapatty",
-      "Pariyakannalapatty",
-      "Aravamatrapally",
-      "Badanavadi",
-      "Lakkinayakanpatty",
-      "Su.Pallipattu",
-      "Aravamatrapalli"
-    ],
-    "date": "2026-12-18",
-    "fromTime": "10:00",
-    "toTime": "15:00",
-    "reason": "Maintenance"
-  },
-  {
-    "id": 196,
-    "circle": "TIRUPATTUR",
-    "town": "Koratty",
-    "substation": "KORATTY 110/33 KV SS",
-    "feeder": "KORATTY 110/33 KV SS",
-    "localities": [
-      "Koratty",
-      "Kunichi"
-    ],
-    "date": "2026-12-18",
-    "fromTime": "10:00",
-    "toTime": "15:00",
-    "reason": "Maintenance"
-  },
-  {
-    "id": 197,
-    "circle": "TIRUPATTUR",
-    "town": "Anuppu",
-    "substation": "110/33-11KV  ANUPPU SS",
-    "feeder": "110/33-11KV  ANUPPU SS",
-    "localities": [
-      "Anuppu",
-      "K.Mottur",
-      "Kallapadi",
-      "Kathirkulam",
-      "Veerachettipalli",
-      "Ramapuram."
+      "Kurusilapattu",
+      "Karambur",
+      "Pallavalli",
+      "Koodapattu",
+      "Rajapalayam",
+      "Perumappattu",
+      "Jalagmparai",
+      "Ettikuttai",
+      "Andiyappanoor",
+      "Narayanapuram",
+      "Jalagamparai"
     ],
     "date": "2026-12-19",
     "fromTime": "10:00",
@@ -3914,28 +3261,23 @@
     "reason": "Maintenance"
   },
   {
-    "id": 198,
+    "id": 163,
     "circle": "TIRUPATTUR",
-    "town": "Paradarami",
-    "substation": "PARADARAMI 33 KV",
-    "feeder": "PARADARAMI 33 KV",
+    "town": "Pudurnadu",
+    "substation": "PUDURNADU 33/11 KV SS",
+    "feeder": "PUDURNADU 33/11 KV SS",
     "localities": [
-      "paradarami",
-      "poosarivalasai",
-      "puttavaripalli",
-      "anganampalli",
-      "mottoor",
-      "v.s.puram",
-      "samireddypally",
-      "ariguvarapally",
-      "modikuppam",
-      "kothur",
-      "v.d.palayam",
-      "rangasamuthiram",
-      "gangapuram",
-      "d.p.palayam",
-      "reddiyarpally",
-      "Vilut"
+      "Kambukudi",
+      "Thagarakuppam",
+      "Naduvur",
+      "Valuthalmpattu",
+      "Puliyur",
+      "Nellipattu",
+      "Nellivasal",
+      "Melur",
+      "Kallavoor",
+      "Perumpalli",
+      "Chinnavattanoor"
     ],
     "date": "2026-12-19",
     "fromTime": "10:00",
@@ -3943,79 +3285,7 @@
     "reason": "Maintenance"
   },
   {
-    "id": 199,
-    "circle": "TIRUPATTUR",
-    "town": "Modikuppam",
-    "substation": "MODIKUPPAM/33KV SS",
-    "feeder": "MODIKUPPAM/33KV SS",
-    "localities": [
-      "Modikuppam",
-      "Gollapally",
-      "Sengundram",
-      "S.Mottur",
-      "D.K.pally",
-      "Kottamitta",
-      "Mathetipally",
-      "Amburanatty"
-    ],
-    "date": "2026-12-19",
-    "fromTime": "10:00",
-    "toTime": "15:00",
-    "reason": "Maintenance"
-  },
-  {
-    "id": 200,
-    "circle": "TIRUPATTUR",
-    "town": "Pitchanoor",
-    "substation": "PITCHANOOR 33/11 KV SS",
-    "feeder": "PITCHANOOR 33/11 KV SS",
-    "localities": [
-      "Pichanoor",
-      "Kaliyammanpatty",
-      "Teachers colony",
-      "Aliyar street",
-      "Dharanampet",
-      "Market",
-      "Kallur",
-      "Bhuvaneshwaripet",
-      "Bodipet"
-    ],
-    "date": "2026-12-19",
-    "fromTime": "10:00",
-    "toTime": "15:00",
-    "reason": "Maintenance"
-  },
-  {
-    "id": 201,
-    "circle": "TIRUPATTUR",
-    "town": "Sedukkarai",
-    "substation": "SEDHUKKARAI 33 KV",
-    "feeder": "SEDHUKKARAI 33 KV",
-    "localities": [
-      "Sedhukkarai",
-      "Nehruji nagar",
-      "Vinayagapuram",
-      "Thangam nagar",
-      "Seruvangi",
-      "Karthikeyapuram",
-      "Santhapet",
-      "Kamatchiammanpet",
-      "Bosepet",
-      "Sunnambupet",
-      "Nadupet",
-      "Pudhupet",
-      "RS Nagar",
-      "New Busstand",
-      "Ammananguppam",
-      "Periyampat"
-    ],
-    "date": "2026-12-19",
-    "fromTime": "10:00",
-    "toTime": "15:00",
-    "reason": "Maintenance"
-  },
-  {
-    "id": 202,
+    "id": 164,
     "circle": "TIRUPATTUR",
     "town": "Pakkam",
     "substation": "PAKKAM 110 KV",
@@ -4045,27 +3315,28 @@
     "reason": "Maintenance"
   },
   {
-    "id": 203,
+    "id": 165,
     "circle": "TIRUPATTUR",
-    "town": "Velakkalnatham",
-    "substation": "VELAKKALNATHAM 33 KV SS",
-    "feeder": "VELAKKALNATHAM 33 KV SS",
+    "town": "Sedukkarai",
+    "substation": "SEDHUKKARAI 33 KV",
+    "feeder": "SEDHUKKARAI 33 KV",
     "localities": [
-      "Velakkalnatham",
-      "Walur",
-      "Vepalnatham",
-      "Paniyandapalli",
-      "Chinnagoundanur",
-      "Veerapalli",
-      "Bharathi nagar",
-      "Bynapalli",
-      "Velakalnatham",
-      "Nandhipenda",
-      "Sivankuttai",
-      "Nandhipenda",
-      "Kitapiyanur",
-      "Bynapalli",
-      "Sunambukuttai"
+      "Sedhukkarai",
+      "Nehruji nagar",
+      "Vinayagapuram",
+      "Thangam nagar",
+      "Seruvangi",
+      "Karthikeyapuram",
+      "Santhapet",
+      "Kamatchiammanpet",
+      "Bosepet",
+      "Sunnambupet",
+      "Nadupet",
+      "Pudhupet",
+      "RS Nagar",
+      "New Busstand",
+      "Ammananguppam",
+      "Periyampat"
     ],
     "date": "2026-12-19",
     "fromTime": "10:00",
@@ -4073,23 +3344,21 @@
     "reason": "Maintenance"
   },
   {
-    "id": 204,
+    "id": 166,
     "circle": "TIRUPATTUR",
-    "town": "Pudurnadu",
-    "substation": "PUDURNADU 33/11 KV SS",
-    "feeder": "PUDURNADU 33/11 KV SS",
+    "town": "Pitchanoor",
+    "substation": "PITCHANOOR 33/11 KV SS",
+    "feeder": "PITCHANOOR 33/11 KV SS",
     "localities": [
-      "Kambukudi",
-      "Thagarakuppam",
-      "Naduvur",
-      "Valuthalmpattu",
-      "Puliyur",
-      "Nellipattu",
-      "Nellivasal",
-      "Melur",
-      "Kallavoor",
-      "Perumpalli",
-      "Chinnavattanoor"
+      "Pichanoor",
+      "Kaliyammanpatty",
+      "Teachers colony",
+      "Aliyar street",
+      "Dharanampet",
+      "Market",
+      "Kallur",
+      "Bhuvaneshwaripet",
+      "Bodipet"
     ],
     "date": "2026-12-19",
     "fromTime": "10:00",
@@ -4097,23 +3366,20 @@
     "reason": "Maintenance"
   },
   {
-    "id": 205,
+    "id": 167,
     "circle": "TIRUPATTUR",
-    "town": "Kurisilapet",
-    "substation": "KURUSILAPET 33 KV",
-    "feeder": "KURUSILAPET 33 KV",
+    "town": "Modikuppam",
+    "substation": "MODIKUPPAM/33KV SS",
+    "feeder": "MODIKUPPAM/33KV SS",
     "localities": [
-      "Kurusilapattu",
-      "Karambur",
-      "Pallavalli",
-      "Koodapattu",
-      "Rajapalayam",
-      "Perumappattu",
-      "Jalagmparai",
-      "Ettikuttai",
-      "Andiyappanoor",
-      "Narayanapuram",
-      "Jalagamparai"
+      "Modikuppam",
+      "Gollapally",
+      "Sengundram",
+      "S.Mottur",
+      "D.K.pally",
+      "Kottamitta",
+      "Mathetipally",
+      "Amburanatty"
     ],
     "date": "2026-12-19",
     "fromTime": "10:00",
@@ -4121,22 +3387,18 @@
     "reason": "Maintenance"
   },
   {
-    "id": 206,
+    "id": 168,
     "circle": "TIRUPATTUR",
-    "town": "Tirupattur",
-    "substation": "TIRUPATTUR 33 KV",
-    "feeder": "TIRUPATTUR 33 KV",
+    "town": "Anuppu",
+    "substation": "110/33-11KV  ANUPPU SS",
+    "feeder": "110/33-11KV  ANUPPU SS",
     "localities": [
-      "Tirupattur town",
-      "Sakthi Nagar",
-      "Jinna Road",
-      "Achamangalam",
-      "Katteri",
-      "Muthur",
-      "asiriyar Nagar",
-      "Pachal",
-      "Palnankuppam",
-      "Vengayapalli"
+      "Anuppu",
+      "K.Mottur",
+      "Kallapadi",
+      "Kathirkulam",
+      "Veerachettipalli",
+      "Ramapuram."
     ],
     "date": "2026-12-19",
     "fromTime": "10:00",
@@ -4144,28 +3406,28 @@
     "reason": "Maintenance"
   },
   {
-    "id": 207,
+    "id": 169,
     "circle": "TIRUPATTUR",
-    "town": "Tirupattur",
-    "substation": "THIRUPATHUR 110 KV",
-    "feeder": "THIRUPATHUR 110 KV",
+    "town": "Paradarami",
+    "substation": "PARADARAMI 33 KV",
+    "feeder": "PARADARAMI 33 KV",
     "localities": [
-      "Tirupattur Town",
-      "Vengalapuram",
-      "c ashram",
-      "Athiyur",
-      "Pulikuttai",
-      "Ramakkapettai",
-      "Kamaraj Nagar",
-      "Housing Board I & II",
-      "Kottai street",
-      "Arif Nagar",
-      "jeorgepettai",
-      "Pa.Mudhampattei",
-      "Madavalam",
-      "Madapalli",
-      "kodumamballi",
-      "Agara"
+      "paradarami",
+      "poosarivalasai",
+      "puttavaripalli",
+      "anganampalli",
+      "mottoor",
+      "v.s.puram",
+      "samireddypally",
+      "ariguvarapally",
+      "modikuppam",
+      "kothur",
+      "v.d.palayam",
+      "rangasamuthiram",
+      "gangapuram",
+      "d.p.palayam",
+      "reddiyarpally",
+      "Vilut"
     ],
     "date": "2026-12-19",
     "fromTime": "10:00",
@@ -4173,7 +3435,7 @@
     "reason": "Maintenance"
   },
   {
-    "id": 208,
+    "id": 170,
     "circle": "TIRUPATTUR",
     "town": "Kandili",
     "substation": "KANDHILI 33 KV",
@@ -4204,170 +3466,192 @@
     "reason": "Maintenance"
   },
   {
-    "id": 209,
-    "circle": "TRICHY METRO",
-    "town": "TRICHY",
-    "substation": "K.SATHANOOR 110 /11 KV SS",
-    "feeder": "K.SATHANOOR 110 /11 KV SS",
+    "id": 171,
+    "circle": "TIRUPATTUR",
+    "town": "Tirupattur",
+    "substation": "TIRUPATTUR 33 KV",
+    "feeder": "TIRUPATTUR 33 KV",
     "localities": [
-      "KUTTY AMBALAKRAN PATTY  THENDRAL NGR",
-      "USMAN ALI NGR",
-      "VASANTHA NGR",
-      "RAJARAM SALAI",
-      "GOVARTHAN GARDEN",
-      "MGR NGR",
-      "OLAIYUR",
-      "PARI NGR",
-      "RAJA MANIKAM PILLAI ST",
-      "RAMA MOORTHI NGR",
-      "SATHANOOR",
-      "THANGAIYA NGR EXTN"
-    ],
-    "date": "2026-12-17",
-    "fromTime": "10:00",
-    "toTime": "15:00",
-    "reason": "MONTHLY MAINTENANCE"
-  },
-  {
-    "id": 210,
-    "circle": "TRICHY METRO",
-    "town": "TRICHY",
-    "substation": "VARAGANERI 33/11 KV SS",
-    "feeder": "VARAGANERI 33/11 KV SS",
-    "localities": [
-      "THANJAI RD",
-      "MAHALAKSHMI NGR",
-      "VADAKU THARANALLUR",
-      "MARIYAM ST",
-      "VARAGANERY",
-      "MALLIGAIPURAM",
-      "EDAST",
-      "ANNAI NGR 1-6 CROSS",
-      "IRUDHAYA PURAM",
-      "VARAGANERY",
-      "KULUMI KARAI",
-      "NADU ST",
-      "AGRAHARAM",
-      "THOPPU ST",
-      "THERKU PILLAIYA"
-    ],
-    "date": "2026-12-17",
-    "fromTime": "10:00",
-    "toTime": "15:00",
-    "reason": "MONTHLY MAINTENANCE"
-  },
-  {
-    "id": 211,
-    "circle": "TRICHY METRO",
-    "town": "TRICHY",
-    "substation": "THENNUR 110 /33-11 KV SS",
-    "feeder": "THENNUR 110 /33-11 KV SS",
-    "localities": [
-      "ANNAMALIPURAM",
-      "THENNUR HIGH RD",
-      "THILLAI NGR",
-      "SASTRI RD",
-      "ANNAMALAINGR",
-      "ANNA NGR",
-      "MADHURAI RD",
-      "SUB JAIL RD",
-      "NADU KUJILI ST",
-      "BIG BZR",
-      "SANDHUKADAI",
-      "DIMOND BZR",
-      "ALIMAL ST",
-      "KILATHAR ST",
-      "PAKKALI ST",
-      "PUTHU REDDI ST"
-    ],
-    "date": "2026-12-17",
-    "fromTime": "10:00",
-    "toTime": "15:00",
-    "reason": "MONTHLY MAINTENANCE"
-  },
-  {
-    "id": 212,
-    "circle": "TRICHY METRO",
-    "town": "TRICHY",
-    "substation": "SAMAYAPURAM 110/22-11 KV SS",
-    "feeder": "SAMAYAPURAM 110/22-11 KV SS",
-    "localities": [
-      "THENUR",
-      "VENGAKUDY",
-      "MARUTHUR",
-      "MANACHANALLUR",
-      "KONALAI",
-      "THACHANKURICHI",
-      "AKKARAIPATTY",
-      "PANAMANGALAM",
-      "BITCHANDARKOVIL",
-      "ECHAMPATTY",
-      "THIRUPATTUR",
-      "GANGACAUVERY",
-      "AYYAMPALAYAM"
-    ],
-    "date": "2026-12-17",
-    "fromTime": "10:00",
-    "toTime": "15:00",
-    "reason": "MONTHLY MAINTENANCE"
-  },
-  {
-    "id": 213,
-    "circle": "UDUMALPET",
-    "town": "Pollachi",
-    "substation": "Thalakkarai Muthur 110 / 22 KV SS",
-    "feeder": "Thalakkarai Muthur 110 / 22 KV SS",
-    "localities": [
+      "Tirupattur town",
+      "Sakthi Nagar",
+      "Jinna Road",
+      "Achamangalam",
+      "Katteri",
       "Muthur",
-      "Ayyampalayam",
-      "Nallur",
-      "Vadugapalayam",
-      "Mannur",
-      "Ramapattinam",
-      "Devampadi",
-      "Vallaiyakoundannur",
-      "Bodipalayam",
-      "Sakthigarden",
-      "Goldencity",
-      "Ganthinagar",
-      "Ponnapuram",
-      "Sangampalayam",
-      "Valavannagar",
-      "JJcolani",
-      "Vengatasacolany"
+      "asiriyar Nagar",
+      "Pachal",
+      "Palnankuppam",
+      "Vengayapalli"
     ],
-    "date": "2026-12-17",
+    "date": "2026-12-19",
     "fromTime": "10:00",
     "toTime": "15:00",
     "reason": "Maintenance"
   },
   {
-    "id": 214,
-    "circle": "UDUMALPET",
-    "town": "Pollachi",
-    "substation": "MARICHAINAIKANPALAYAM 110 KV",
-    "feeder": "MARICHAINAIKANPALAYAM 110 KV",
+    "id": 172,
+    "circle": "TIRUPATTUR",
+    "town": "Tirupattur",
+    "substation": "THIRUPATHUR 110 KV",
+    "feeder": "THIRUPATHUR 110 KV",
     "localities": [
-      "M.N.Palayam.Vaalaikombunaagur",
-      "Subiyakoundanpudur",
-      "Aalangkadavu",
-      "Valanthayamaram",
-      "Meenakchipuram",
-      "Kulathupudur",
-      "Pariyaothu",
-      "Dheevanshapudur",
-      "Kanapathipalayam",
-      "Kovinthapuram",
-      "Kaaliyappakoundanpudur",
-      "Aathupollachi"
+      "Tirupattur Town",
+      "Vengalapuram",
+      "c ashram",
+      "Athiyur",
+      "Pulikuttai",
+      "Ramakkapettai",
+      "Kamaraj Nagar",
+      "Housing Board I & II",
+      "Kottai street",
+      "Arif Nagar",
+      "jeorgepettai",
+      "Pa.Mudhampattei",
+      "Madavalam",
+      "Madapalli",
+      "kodumamballi",
+      "Agara"
     ],
-    "date": "2026-12-17",
+    "date": "2026-12-19",
     "fromTime": "10:00",
     "toTime": "15:00",
     "reason": "Maintenance"
   },
   {
-    "id": 215,
+    "id": 173,
+    "circle": "TIRUPATTUR",
+    "town": "Velakkalnatham",
+    "substation": "VELAKKALNATHAM 33 KV SS",
+    "feeder": "VELAKKALNATHAM 33 KV SS",
+    "localities": [
+      "Velakkalnatham",
+      "Walur",
+      "Vepalnatham",
+      "Paniyandapalli",
+      "Chinnagoundanur",
+      "Veerapalli",
+      "Bharathi nagar",
+      "Bynapalli",
+      "Velakalnatham",
+      "Nandhipenda",
+      "Sivankuttai",
+      "Nandhipenda",
+      "Kitapiyanur",
+      "Bynapalli",
+      "Sunambukuttai"
+    ],
+    "date": "2026-12-19",
+    "fromTime": "10:00",
+    "toTime": "15:00",
+    "reason": "Maintenance"
+  },
+  {
+    "id": 174,
+    "circle": "TRICHY METRO",
+    "town": "TRICHY",
+    "substation": "MUSIRI 110/11 KV SS",
+    "feeder": "MUSIRI 110/11 KV SS",
+    "localities": [
+      "MUSIRI OHT",
+      "AYYAMBALAYAM",
+      "VELLUR",
+      "KAMATCHIPATTY",
+      "THANDALAI",
+      "THANDALAIPUTHUR",
+      "MANAMEDU",
+      "NATCHIYAPUTHUR",
+      "THUMBALAM",
+      "SOLAMPATTY",
+      "PERUMALPALAYAM",
+      "METTU PATTY",
+      "PIDARI KOVIL",
+      "ALAGAPATTY"
+    ],
+    "date": "2026-12-19",
+    "fromTime": "10:00",
+    "toTime": "15:00",
+    "reason": "MONTHLY MAINTENANCE"
+  },
+  {
+    "id": 175,
+    "circle": "TRICHY METRO",
+    "town": "TRICHY",
+    "substation": "MANNARPURAM 33/11 KV  SS",
+    "feeder": "MANNARPURAM 33/11 KV  SS",
+    "localities": [
+      "MANNARPURAM",
+      "SUBRAMANIYAPURAM",
+      "CRAWFORD",
+      "KOTTAPATTU",
+      "PONMALAIPATTY",
+      "KAJAMALAI",
+      "KALLUKULI",
+      "RANJITHAPURAM",
+      "ULAGANATHAPURAM",
+      "NMK CLY",
+      "CIRCUIT HOUSE CLNY",
+      "EB CLNY",
+      "KAJA NGR"
+    ],
+    "date": "2026-12-19",
+    "fromTime": "10:00",
+    "toTime": "15:00",
+    "reason": "MONTHLY MAINTENANCE"
+  },
+  {
+    "id": 176,
+    "circle": "TRICHY METRO",
+    "town": "TRICHY",
+    "substation": "EDAMALAIPATTIPUDUR 33/11 KV SS",
+    "feeder": "EDAMALAIPATTIPUDUR 33/11 KV SS",
+    "localities": [
+      "ANBU NGR",
+      "E.PUTHUR",
+      "KRISHNAPURAM 1&2  CROSS",
+      "RAMACHANDRA NGR",
+      "KUTTI MALAI",
+      "ARASU  CLY",
+      "RAJEEV GANTHI NGR",
+      "KRS NGR",
+      "RMS CLY",
+      "ARUNACHALAM CLY",
+      "SOKKALINGAPURAM"
+    ],
+    "date": "2026-12-19",
+    "fromTime": "10:00",
+    "toTime": "15:00",
+    "reason": "MONTHLY MAINTENANCE"
+  },
+  {
+    "id": 177,
+    "circle": "TRICHY METRO",
+    "town": "TRICHY",
+    "substation": "TRICHY 110/33-11 KV (GRID)  SS",
+    "feeder": "TRICHY 110/33-11 KV (GRID)  SS",
+    "localities": [
+      "CENTRALBUSSTAND",
+      "VOCROAD",
+      "CANTONMENT",
+      "UKTMALAI",
+      "KALLANGADURAMALINGA NGR",
+      "COLLECTOR OFF RD",
+      "FATHIMA NGR",
+      "WALAJARD KUMARAN NGR",
+      "ESIHOSPITAL",
+      "LINGAM NGR",
+      "PROMINAND RD",
+      "PANDAMANGALAM",
+      "GORIMEDU",
+      "KAJAPETTAI",
+      "VASAN NGR."
+    ],
+    "date": "2026-12-19",
+    "fromTime": "10:00",
+    "toTime": "15:00",
+    "reason": "MONTHLY MAINTENANCE"
+  },
+  {
+    "id": 178,
     "circle": "UDUMALPET",
     "town": "udumalpet",
     "substation": "MADATHUKULAM 110 KV",
@@ -4390,7 +3674,7 @@
     "reason": "Maintenance"
   },
   {
-    "id": 216,
+    "id": 179,
     "circle": "UDUMALPET",
     "town": "Angalakurichi",
     "substation": "IYERPADY 110/22 kv",
@@ -4420,7 +3704,7 @@
     "reason": "Maintenance"
   },
   {
-    "id": 217,
+    "id": 180,
     "circle": "UDUMALPET",
     "town": "Pollachi",
     "substation": "ALAMARATHUR 110/22 KV SS",
@@ -4449,7 +3733,7 @@
     "reason": "Maintenance"
   },
   {
-    "id": 218,
+    "id": 181,
     "circle": "UDUMALPET",
     "town": "Angalakurichi",
     "substation": "ANGALAKURICHI 110 KV",
@@ -4478,7 +3762,7 @@
     "reason": "Maintenance"
   },
   {
-    "id": 219,
+    "id": 182,
     "circle": "UDUMALPET",
     "town": "udumalpet",
     "substation": "POOLAVADY 110 KV",
@@ -4505,38 +3789,17 @@
     "reason": "Maintenance"
   },
   {
-    "id": 220,
+    "id": 183,
     "circle": "VELLORE",
-    "town": "KATPADI",
-    "substation": "110/33 -11KV KATPADI SS",
-    "feeder": "110/33 -11KV KATPADI SS",
+    "town": "SATHUVACHARI",
+    "substation": "110/11 KV SATHUVACHARI SS",
+    "feeder": "110/11 KV SATHUVACHARI SS",
     "localities": [
-      "Gandhi nagar",
-      "Senur",
-      "Chenguttai",
-      "Kalputhur",
-      "EB Colony",
-      "Viruthambut",
-      "Dharapadavedu",
-      "Kangeyanallure and Katpadi surrounding areas."
-    ],
-    "date": "2026-12-17",
-    "fromTime": "10:00",
-    "toTime": "15:00",
-    "reason": "Maintenance work"
-  },
-  {
-    "id": 221,
-    "circle": "VELLORE",
-    "town": "VADUGANTHANGAL",
-    "substation": "110/11 KV VADUGANTHANGAL SS",
-    "feeder": "110/11 KV VADUGANTHANGAL SS",
-    "localities": [
-      "K.V Kuppam",
-      "P.K.KuppamLatheri",
-      "Thirumani",
-      "Pasumathur",
-      "Panamadangi and Vaduganthangal surrounding areas"
+      "Saidapet",
+      "CMC colony",
+      "Rangapuram",
+      "Vallar",
+      "Kagithapatrai and Sathuvachari surrounding areas"
     ],
     "date": "2026-12-19",
     "fromTime": "10:00",
@@ -4544,7 +3807,26 @@
     "reason": "Maintenance work"
   },
   {
-    "id": 222,
+    "id": 184,
+    "circle": "VELLORE",
+    "town": "BANAVARAM",
+    "substation": "33/11KV BANAVARAM UM SS",
+    "feeder": "33/11KV BANAVARAM UM SS",
+    "localities": [
+      "Banavaram",
+      "Velithagipuram",
+      "Pudhur",
+      "Mangalam",
+      "Melveeranam",
+      "Ponnappanthangal and  Banavaram surrounding areas"
+    ],
+    "date": "2026-12-19",
+    "fromTime": "10:00",
+    "toTime": "15:00",
+    "reason": "Maintenance work"
+  },
+  {
+    "id": 185,
     "circle": "VELLORE",
     "town": "MELPADI",
     "substation": "MELPADI 110/33-11KV SS",
@@ -4565,7 +3847,7 @@
     "reason": "Maintenance work"
   },
   {
-    "id": 223,
+    "id": 186,
     "circle": "VELLORE",
     "town": "KEERAISATHU",
     "substation": "33/11 KV KEERAISATHU SS",
@@ -4591,7 +3873,7 @@
     "reason": "Maintenance work"
   },
   {
-    "id": 224,
+    "id": 187,
     "circle": "VELLORE",
     "town": "M.R.PURAM",
     "substation": "110/11 KV MUGUNDARAYAPURAM  SS",
@@ -4608,7 +3890,7 @@
     "reason": "Maintenance work"
   },
   {
-    "id": 225,
+    "id": 188,
     "circle": "VELLORE",
     "town": "M.V. PURAM",
     "substation": "110/11 KV MELVENKATAPURAM SS",
@@ -4629,7 +3911,7 @@
     "reason": "Maintenance work"
   },
   {
-    "id": 226,
+    "id": 189,
     "circle": "VELLORE",
     "town": "SHOLINGHUR",
     "substation": "110/33-11 KV SHOLINGHUR SS",
@@ -4649,7 +3931,7 @@
     "reason": "Maintenance work"
   },
   {
-    "id": 227,
+    "id": 190,
     "circle": "VELLORE",
     "town": "KARIKKAL",
     "substation": "33/11KV KARIKKAL SS",
@@ -4667,7 +3949,7 @@
     "reason": "Maintenance work"
   },
   {
-    "id": 228,
+    "id": 191,
     "circle": "VELLORE",
     "town": "PARAVATHUR",
     "substation": "33/11 KV PARAVATHUR SS",
@@ -4685,7 +3967,7 @@
     "reason": "Maintenance work"
   },
   {
-    "id": 229,
+    "id": 192,
     "circle": "VELLORE",
     "town": "MOSUR",
     "substation": "110/33-11 KV MOSUR",
@@ -4701,7 +3983,7 @@
     "reason": "Maintenance work"
   },
   {
-    "id": 230,
+    "id": 193,
     "circle": "VELLORE",
     "town": "ARAKKONAM WINTERPET",
     "substation": "33/11 KV ARAKKONAM SS",
@@ -4724,7 +4006,7 @@
     "reason": "Maintenance work"
   },
   {
-    "id": 231,
+    "id": 194,
     "circle": "VELLORE",
     "town": "ARAKKONAM RAPDRP",
     "substation": "33/11 KV UM ARAKKONAM SS",
@@ -4746,7 +4028,7 @@
     "reason": "Maintenance work"
   },
   {
-    "id": 232,
+    "id": 195,
     "circle": "VELLORE",
     "town": "PALLUR",
     "substation": "110/11 KV PALLUR SS",
@@ -4764,7 +4046,7 @@
     "reason": "Maintenance work"
   },
   {
-    "id": 233,
+    "id": 196,
     "circle": "VELLORE",
     "town": "PUNNAI",
     "substation": "110/33 KV PUNNAI SS",
@@ -4781,7 +4063,7 @@
     "reason": "Maintenance work"
   },
   {
-    "id": 234,
+    "id": 197,
     "circle": "VELLORE",
     "town": "PUNNAI",
     "substation": "33/11 KV PUNNAI  SS",
@@ -4807,7 +4089,7 @@
     "reason": "Maintenance work"
   },
   {
-    "id": 235,
+    "id": 198,
     "circle": "VELLORE",
     "town": "THAKKOLAM",
     "substation": "110/11 KV THAKKOLAM SS",
@@ -4823,18 +4105,17 @@
     "reason": "Maintenance work"
   },
   {
-    "id": 236,
+    "id": 199,
     "circle": "VELLORE",
-    "town": "BANAVARAM",
-    "substation": "33/11KV BANAVARAM UM SS",
-    "feeder": "33/11KV BANAVARAM UM SS",
+    "town": "VADUGANTHANGAL",
+    "substation": "110/11 KV VADUGANTHANGAL SS",
+    "feeder": "110/11 KV VADUGANTHANGAL SS",
     "localities": [
-      "Banavaram",
-      "Velithagipuram",
-      "Pudhur",
-      "Mangalam",
-      "Melveeranam",
-      "Ponnappanthangal and  Banavaram surrounding areas"
+      "K.V Kuppam",
+      "P.K.KuppamLatheri",
+      "Thirumani",
+      "Pasumathur",
+      "Panamadangi and Vaduganthangal surrounding areas"
     ],
     "date": "2026-12-19",
     "fromTime": "10:00",
@@ -4842,168 +4123,7 @@
     "reason": "Maintenance work"
   },
   {
-    "id": 237,
-    "circle": "VELLORE",
-    "town": "SATHUVACHARI",
-    "substation": "110/11 KV SATHUVACHARI SS",
-    "feeder": "110/11 KV SATHUVACHARI SS",
-    "localities": [
-      "Saidapet",
-      "CMC colony",
-      "Rangapuram",
-      "Vallar",
-      "Kagithapatrai and Sathuvachari surrounding areas"
-    ],
-    "date": "2026-12-19",
-    "fromTime": "10:00",
-    "toTime": "15:00",
-    "reason": "Maintenance work"
-  },
-  {
-    "id": 238,
-    "circle": "VILLUPURAM",
-    "town": "Murukkeri",
-    "substation": "MURUKKERI 33/11 KV",
-    "feeder": "MURUKKERI 33/11 KV",
-    "localities": [
-      "Murukkery",
-      "Kelapakkam",
-      "Rayanallur",
-      "Vatanerkunam",
-      "Nadukuppam",
-      "Brammadesam",
-      "Alankuppam",
-      "Perumukkal",
-      "Keearunkunam",
-      "Keelsiviri",
-      "Avanipur",
-      "Pankolathur",
-      "Andapattu",
-      "Atchipakkam",
-      "Karuvapakkam"
-    ],
-    "date": "2026-12-17",
-    "fromTime": "10:00",
-    "toTime": "15:00",
-    "reason": "Maintenance Work"
-  },
-  {
-    "id": 239,
-    "circle": "VILLUPURAM",
-    "town": "Sornavoor",
-    "substation": "SORNAVUR",
-    "feeder": "SORNAVUR",
-    "localities": [
-      "R.R.Palayam",
-      "kongampattu",
-      "Mettupalayam",
-      "Parasurettipalayam",
-      "Kuchipalayam",
-      "Sorappoor",
-      "SornavourKeezhpathi",
-      "Poovarasankuppam",
-      "Pattaraipathi",
-      "A.R.Palayam",
-      "Kalingikuppam",
-      "Veeranam",
-      "Kirshnapuram",
-      "Pakkam"
-    ],
-    "date": "2026-12-17",
-    "fromTime": "10:00",
-    "toTime": "15:00",
-    "reason": "Maintenance Work"
-  },
-  {
-    "id": 240,
-    "circle": "VILLUPURAM",
-    "town": "Gingee",
-    "substation": "GINGEE 110 KV",
-    "feeder": "GINGEE 110 KV",
-    "localities": [
-      "Gingee Town",
-      "Nattarmangalam",
-      "Kalaiyur",
-      "Eachur",
-      "Melkalavai",
-      "Aviyur",
-      "Melolakkur",
-      "Thondur",
-      "Agalur",
-      "Sethuvarayanallur",
-      "Pennagar",
-      "Kallapuliyur",
-      "Sathiyamangalam",
-      "Sokuppam",
-      "Veramanallur",
-      "Thenpalay",
-      "Semmedu",
-      "Alampoondy"
-    ],
-    "date": "2026-12-17",
-    "fromTime": "10:00",
-    "toTime": "15:00",
-    "reason": "Maintenance Work"
-  },
-  {
-    "id": 241,
-    "circle": "VILLUPURAM",
-    "town": "Villupuram",
-    "substation": "VILLUPURAM(OPERATION) 110 KV",
-    "feeder": "VILLUPURAM(OPERATION) 110 KV",
-    "localities": [
-      "Villupuram",
-      "Chennai NH Road",
-      "Tiruchy NH road",
-      "Gingee road",
-      "Mampalapattu road",
-      "Vandimedu",
-      "Vadaku street",
-      "Virattikuppam",
-      "K.V.R.Nagar",
-      "Nannadu",
-      "Pappankulam",
-      "Thiruvamathur",
-      "Om sakthi nagar",
-      "Kappur",
-      "Maragathapu"
-    ],
-    "date": "2026-12-17",
-    "fromTime": "10:00",
-    "toTime": "15:00",
-    "reason": "Maintenance Work"
-  },
-  {
-    "id": 242,
-    "circle": "VILLUPURAM",
-    "town": "Kanjanur",
-    "substation": "KANJANUR 110 KV",
-    "feeder": "KANJANUR 110 KV",
-    "localities": [
-      "Kanjanur",
-      "Elusempon",
-      "C.N.Palayam",
-      "Nangathur",
-      "Anniyur",
-      "Perungalampoondi",
-      "Salavanur",
-      "Panamalaipettai",
-      "Puthukaruvatchi",
-      "Oldkaruvatchi",
-      "Vellaiyampattu",
-      "Sitheri",
-      "Velleripattu",
-      "Sangeethamangalam",
-      "Se Puthur",
-      "Se K"
-    ],
-    "date": "2026-12-19",
-    "fromTime": "10:00",
-    "toTime": "15:00",
-    "reason": "Maintenance Work"
-  },
-  {
-    "id": 243,
+    "id": 200,
     "circle": "VILLUPURAM",
     "town": "Madhurapakkam",
     "substation": "MADURAPAKKAM 110 KV",
@@ -5033,7 +4153,36 @@
     "reason": "Maintenance Work"
   },
   {
-    "id": 244,
+    "id": 201,
+    "circle": "VILLUPURAM",
+    "town": "Kanjanur",
+    "substation": "KANJANUR 110 KV",
+    "feeder": "KANJANUR 110 KV",
+    "localities": [
+      "Kanjanur",
+      "Elusempon",
+      "C.N.Palayam",
+      "Nangathur",
+      "Anniyur",
+      "Perungalampoondi",
+      "Salavanur",
+      "Panamalaipettai",
+      "Puthukaruvatchi",
+      "Oldkaruvatchi",
+      "Vellaiyampattu",
+      "Sitheri",
+      "Velleripattu",
+      "Sangeethamangalam",
+      "Se Puthur",
+      "Se K"
+    ],
+    "date": "2026-12-19",
+    "fromTime": "10:00",
+    "toTime": "15:00",
+    "reason": "Maintenance Work"
+  },
+  {
+    "id": 202,
     "circle": "VILLUPURAM",
     "town": "Valavanur",
     "substation": "VALAVANUR 110 KV",
@@ -5061,7 +4210,7 @@
     "reason": "Maintenance Work"
   },
   {
-    "id": 245,
+    "id": 203,
     "circle": "VILLUPURAM",
     "town": "Elamangalam",
     "substation": "ELAMANGALAM 110 KV",
@@ -5090,7 +4239,26 @@
     "reason": "Maintenance Work"
   },
   {
-    "id": 246,
+    "id": 204,
+    "circle": "VILLUPURAM",
+    "town": "Vanur",
+    "substation": "VANUR",
+    "feeder": "VANUR",
+    "localities": [
+      "Vanur",
+      "Nainarpalayam",
+      "Ottai",
+      "Katrampakkam",
+      "V.Pudhupakkam",
+      "Narayanapuram."
+    ],
+    "date": "2026-12-22",
+    "fromTime": "10:00",
+    "toTime": "15:00",
+    "reason": "Maintenance Work"
+  },
+  {
+    "id": 205,
     "circle": "VILLUPURAM",
     "town": "Thirutchitrambalam",
     "substation": "THIRUCHITRAMBALAM 110 KV",
@@ -5118,7 +4286,7 @@
     "reason": "Maintenance Work"
   },
   {
-    "id": 247,
+    "id": 206,
     "circle": "VILLUPURAM",
     "town": "Arasur",
     "substation": "ARASUR (Villupuram) 110 KV",
@@ -5149,26 +4317,7 @@
     "reason": "Maintenance Work"
   },
   {
-    "id": 248,
-    "circle": "VILLUPURAM",
-    "town": "Vanur",
-    "substation": "VANUR",
-    "feeder": "VANUR",
-    "localities": [
-      "Vanur",
-      "Nainarpalayam",
-      "Ottai",
-      "Katrampakkam",
-      "V.Pudhupakkam",
-      "Narayanapuram."
-    ],
-    "date": "2026-12-22",
-    "fromTime": "10:00",
-    "toTime": "15:00",
-    "reason": "Maintenance Work"
-  },
-  {
-    "id": 249,
+    "id": 207,
     "circle": "VILLUPURAM",
     "town": "Vikravandi",
     "substation": "VIKARAVANDI 110 KV",
@@ -5197,7 +4346,7 @@
     "reason": "Maintenance Work"
   },
   {
-    "id": 250,
+    "id": 208,
     "circle": "VILLUPURAM",
     "town": "Karanaiperichanur",
     "substation": "KARANAIPERICHANUR 110 KV",
@@ -5227,7 +4376,7 @@
     "reason": "Maintenance Work"
   },
   {
-    "id": 251,
+    "id": 209,
     "circle": "VILLUPURAM",
     "town": "Marakkanam",
     "substation": "MARAKKANAM 110/33-11 KV SS",
@@ -5252,34 +4401,7 @@
     "reason": "Maintenance Work"
   },
   {
-    "id": 252,
-    "circle": "VILLUPURAM",
-    "town": "Kandamangalam",
-    "substation": "KANDAMANGALAM 110 KV SS",
-    "feeder": "KANDAMANGALAM 110 KV SS",
-    "localities": [
-      "Kandamangalam",
-      "Chinnababu samuthiram",
-      "Gongarampalayam",
-      "P.S.Palayam",
-      "Pallithennal",
-      "Navammal Kapperi",
-      "Navammal Maruthur",
-      "Sesanganur",
-      "Ponnakuppam",
-      "Kondur",
-      "Mandagapattu",
-      "Kothampakkam",
-      "Periyababusamuthiram",
-      "Kondiy"
-    ],
-    "date": "2026-12-24",
-    "fromTime": "10:00",
-    "toTime": "15:00",
-    "reason": "Maintenance Work"
-  },
-  {
-    "id": 253,
+    "id": 210,
     "circle": "VILLUPURAM",
     "town": "Thayanur",
     "substation": "THAYANUR",
@@ -5309,7 +4431,34 @@
     "reason": "Maintenance Work"
   },
   {
-    "id": 254,
+    "id": 211,
+    "circle": "VILLUPURAM",
+    "town": "Kandamangalam",
+    "substation": "KANDAMANGALAM 110 KV SS",
+    "feeder": "KANDAMANGALAM 110 KV SS",
+    "localities": [
+      "Kandamangalam",
+      "Chinnababu samuthiram",
+      "Gongarampalayam",
+      "P.S.Palayam",
+      "Pallithennal",
+      "Navammal Kapperi",
+      "Navammal Maruthur",
+      "Sesanganur",
+      "Ponnakuppam",
+      "Kondur",
+      "Mandagapattu",
+      "Kothampakkam",
+      "Periyababusamuthiram",
+      "Kondiy"
+    ],
+    "date": "2026-12-24",
+    "fromTime": "10:00",
+    "toTime": "15:00",
+    "reason": "Maintenance Work"
+  },
+  {
+    "id": 212,
     "circle": "VILLUPURAM",
     "town": "Kedar",
     "substation": "KEDAR 110/22 KV SS",
@@ -5340,53 +4489,67 @@
     "reason": "Maintenance Work"
   },
   {
-    "id": 255,
+    "id": 213,
     "circle": "VIRUDUNAGAR",
-    "town": "Virudhunagar",
-    "substation": "VIRUDHUNAGAR 33/11 KV INDOOR SS",
-    "feeder": "VIRUDHUNAGAR 33/11 KV INDOOR SS",
+    "town": "Soolakarai",
+    "substation": "SOOLAKARAI 110/11KV",
+    "feeder": "SOOLAKARAI 110/11KV",
     "localities": [
-      "Virudhunagar Indoor - Pandian Nagar and its surrounding areas"
+      "Soolakarai - Collector Office",
+      "Alagapuri",
+      "Meesalur",
+      "Tholirpettai",
+      "Police Colony and its surrounding areas"
     ],
-    "date": "2026-12-17",
+    "date": "2026-12-19",
     "fromTime": "10:00",
     "toTime": "15:00",
     "reason": "Substation Maintenance"
   },
   {
-    "id": 256,
+    "id": 214,
     "circle": "VIRUDUNAGAR",
-    "town": "Mallankinaru",
-    "substation": "MALLANKINAR 33 KV",
-    "feeder": "MALLANKINAR 33 KV",
+    "town": "Valayapatti",
+    "substation": "VALAYAPATTI 110 KV",
+    "feeder": "VALAYAPATTI 110 KV",
     "localities": [
-      "Mallankinar 33KV",
-      "11KV - and its surroundig areas"
+      "Valayapatti - Kunnur",
+      "Chokkampatti",
+      "Lakshmiyapuram",
+      "A.Thulukkapatti",
+      "Moovaraivenran",
+      "M.Puthupatti",
+      "Krishnankoil",
+      "Alagapuri and its surrounding areas"
     ],
-    "date": "2026-12-17",
+    "date": "2026-12-19",
     "fromTime": "10:00",
     "toTime": "15:00",
     "reason": "Substation Maintenance"
   },
   {
-    "id": 257,
+    "id": 215,
     "circle": "VIRUDUNAGAR",
-    "town": "Mallankinaru",
-    "substation": "Mallankinar 110/33 KV",
-    "feeder": "Mallankinar 110/33 KV",
+    "town": "R.Reddiapatti",
+    "substation": "R.REDDIAPATTI 110 KV",
+    "feeder": "R.REDDIAPATTI 110 KV",
     "localities": [
-      "Mallankinar - Valayankulam",
-      "Alagiyanallur",
-      "Keppllingampatti",
-      "Nagampatti and its surrounding areas"
+      "R.Reddiapatti - Chatrapatti",
+      "Ayyanapuram",
+      "N.Puthur",
+      "Keelarajakularaman",
+      "Thenkarai",
+      "Gopalapuram",
+      "Peyampatti",
+      "Attamill Mukkuroad and its surrounding areas"
     ],
-    "date": "2026-12-17",
+    "date": "2026-12-19",
     "fromTime": "10:00",
     "toTime": "15:00",
     "reason": "Substation Maintenance"
   },
   {
-    "id": 258,
+    "id": 216,
     "circle": "VIRUDUNAGAR",
     "town": "Seithur",
     "substation": "SEITHUR 110 KV",
@@ -5408,7 +4571,7 @@
     "reason": "Substation Maintenance"
   },
   {
-    "id": 259,
+    "id": 217,
     "circle": "VIRUDUNAGAR",
     "town": "Aviyoor",
     "substation": "AVIYUR 110 KV",
@@ -5424,7 +4587,7 @@
     "reason": "Substation Maintenance"
   },
   {
-    "id": 260,
+    "id": 218,
     "circle": "VIRUDUNAGAR",
     "town": "Kariapatty",
     "substation": "KARIAPATTY 33 KV",
@@ -5441,67 +4604,7 @@
     "reason": "Substation Maintenance"
   },
   {
-    "id": 261,
-    "circle": "VIRUDUNAGAR",
-    "town": "R.Reddiapatti",
-    "substation": "R.REDDIAPATTI 110 KV",
-    "feeder": "R.REDDIAPATTI 110 KV",
-    "localities": [
-      "R.Reddiapatti - Chatrapatti",
-      "Ayyanapuram",
-      "N.Puthur",
-      "Keelarajakularaman",
-      "Thenkarai",
-      "Gopalapuram",
-      "Peyampatti",
-      "Attamill Mukkuroad and its surrounding areas"
-    ],
-    "date": "2026-12-19",
-    "fromTime": "10:00",
-    "toTime": "15:00",
-    "reason": "Substation Maintenance"
-  },
-  {
-    "id": 262,
-    "circle": "VIRUDUNAGAR",
-    "town": "Valayapatti",
-    "substation": "VALAYAPATTI 110 KV",
-    "feeder": "VALAYAPATTI 110 KV",
-    "localities": [
-      "Valayapatti - Kunnur",
-      "Chokkampatti",
-      "Lakshmiyapuram",
-      "A.Thulukkapatti",
-      "Moovaraivenran",
-      "M.Puthupatti",
-      "Krishnankoil",
-      "Alagapuri and its surrounding areas"
-    ],
-    "date": "2026-12-19",
-    "fromTime": "10:00",
-    "toTime": "15:00",
-    "reason": "Substation Maintenance"
-  },
-  {
-    "id": 263,
-    "circle": "VIRUDUNAGAR",
-    "town": "Soolakarai",
-    "substation": "SOOLAKARAI 110/11KV",
-    "feeder": "SOOLAKARAI 110/11KV",
-    "localities": [
-      "Soolakarai - Collector Office",
-      "Alagapuri",
-      "Meesalur",
-      "Tholirpettai",
-      "Police Colony and its surrounding areas"
-    ],
-    "date": "2026-12-19",
-    "fromTime": "10:00",
-    "toTime": "15:00",
-    "reason": "Substation Maintenance"
-  },
-  {
-    "id": 264,
+    "id": 219,
     "circle": "VIRUDUNAGAR",
     "town": "Pulvaikarai",
     "substation": "PULVAIKARAI SS 33/11KV",
@@ -5518,7 +4621,7 @@
     "reason": "Substation Maintenance"
   },
   {
-    "id": 265,
+    "id": 220,
     "circle": "VIRUDUNAGAR",
     "town": "Padikasuvaithanpatty",
     "substation": "PADIKKASUVAITHANPATTI 110 KV",
@@ -5535,7 +4638,7 @@
     "reason": "Substation Maintenance"
   },
   {
-    "id": 266,
+    "id": 221,
     "circle": "VIRUDUNAGAR",
     "town": "Mamsapuram",
     "substation": "MAMSAPURAM 33/11 KV SS",
@@ -5549,7 +4652,7 @@
     "reason": "Substation Maintenance"
   },
   {
-    "id": 267,
+    "id": 222,
     "circle": "VIRUDUNAGAR",
     "town": "Thottiyapatti",
     "substation": "THOTTIAPATTI",
@@ -5563,7 +4666,7 @@
     "reason": "Substation Maintenance"
   },
   {
-    "id": 268,
+    "id": 223,
     "circle": "VIRUDUNAGAR",
     "town": "Paraipatti",
     "substation": "PARAIPATTY 110 KV",
@@ -5580,7 +4683,7 @@
     "reason": "Substation Maintenance"
   },
   {
-    "id": 269,
+    "id": 224,
     "circle": "VIRUDUNAGAR",
     "town": "Sivakasi Urban",
     "substation": "SIVAKASI/TOWN(URBAN) 33 KV",
@@ -5597,7 +4700,7 @@
     "reason": "Substation Maintenance"
   },
   {
-    "id": 270,
+    "id": 225,
     "circle": "VIRUDUNAGAR",
     "town": "Naranapuram",
     "substation": "Naranapuram33/11KV",
@@ -5611,7 +4714,7 @@
     "reason": "Substation Maintenance"
   },
   {
-    "id": 271,
+    "id": 226,
     "circle": "VIRUDUNAGAR",
     "town": "Muthuramalingapuram",
     "substation": "MUTHURAMALINGAPURAM",
@@ -5628,7 +4731,7 @@
     "reason": "Substation Maintenance"
   },
   {
-    "id": 272,
+    "id": 227,
     "circle": "VIRUDUNAGAR",
     "town": "Paralachi",
     "substation": "PARALACHI 33 KV /11 KV",
@@ -5645,7 +4748,7 @@
     "reason": "Substation Maintenance"
   },
   {
-    "id": 273,
+    "id": 228,
     "circle": "VIRUDUNAGAR",
     "town": "Narikudi",
     "substation": "NARIKUDI 33 KV",
@@ -5662,7 +4765,7 @@
     "reason": "Substation Maintenance"
   },
   {
-    "id": 274,
+    "id": 229,
     "circle": "VIRUDUNAGAR",
     "town": "Erichanatham",
     "substation": "ERICHANATHAM 110/11  KV",
