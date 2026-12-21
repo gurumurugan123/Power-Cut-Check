@@ -1,9 +1,9 @@
 {
-  "lastFetchedAt": "2026-12-19T11:06:49+05:30",
-  "lastFetchedAtUtc": "2026-12-19T05:36:49Z",
+  "lastFetchedAt": "2026-12-21T11:33:31+05:30",
+  "lastFetchedAtUtc": "2026-12-21T06:03:31Z",
   "source": "https://www.tnebltd.gov.in/outages/viewshutdown.xhtml",
   "script": "scrape_tangedco.py --all",
-  "recordCount": 220,
+  "recordCount": 132,
   "circlesAttempted": [
     "CBE/METRO",
     "CBE/NORTH",
@@ -56,7 +56,6 @@
     "CBE/NORTH",
     "CBE/SOUTH",
     "CUDDALORE",
-    "DHARMAPURI",
     "DINDIGUL",
     "KARUR",
     "KRISHNAGIRI",
@@ -65,10 +64,8 @@
     "PUDUKKOTTAI",
     "SALEM",
     "THANJAVUR",
-    "TIRUPATTUR",
     "TRICHY METRO",
     "UDUMALPET",
-    "VELLORE",
     "VILLUPURAM",
     "VIRUDUNAGAR"
   ],
