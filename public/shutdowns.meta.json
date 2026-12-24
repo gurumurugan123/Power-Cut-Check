@@ -1,9 +1,9 @@
 {
-  "lastFetchedAt": "2026-12-23T11:55:11+05:30",
-  "lastFetchedAtUtc": "2026-12-23T06:25:11Z",
+  "lastFetchedAt": "2026-12-24T12:04:32+05:30",
+  "lastFetchedAtUtc": "2026-12-24T06:34:32Z",
   "source": "https://www.tnebltd.gov.in/outages/viewshutdown.xhtml",
   "script": "scrape_tangedco.py --all",
-  "recordCount": 85,
+  "recordCount": 92,
   "circlesAttempted": [
     "CBE/METRO",
     "CBE/NORTH",
@@ -64,7 +64,6 @@
     "PUDUKKOTTAI",
     "SALEM",
     "THANJAVUR",
-    "THENI",
     "TRICHY METRO",
     "UDUMALPET",
     "VILLUPURAM",
