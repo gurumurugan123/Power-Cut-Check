@@ -1061,6 +1061,136 @@
   },
   {
     "id": 69,
+    "circle": "TRICHY METRO",
+    "town": "TRICHY",
+    "substation": "KALLAKUDY 110/22 KV SS",
+    "feeder": "KALLAKUDY 110/22 KV SS",
+    "localities": [
+      "KALLAKUDY",
+      "VADUGARPETTAI",
+      "V.K.NALLUR",
+      "NATHAM",
+      "MALAVAI",
+      "PULLAMPADI",
+      "KALLGAM",
+      "KANNANUR",
+      "KEELAARASUR",
+      "SIRUKALAPPUR",
+      "THANDAVAKURICHI",
+      "SENKARAIYUR",
+      "VEERAKALLUR",
+      "THATHAMPATTY",
+      "THACHAMKURICHI."
+    ],
+    "date": "2026-12-29",
+    "fromTime": "10:00",
+    "toTime": "16:00",
+    "reason": "EMERGENCY  MAINTENANCE"
+  },
+  {
+    "id": 70,
+    "circle": "TRICHY METRO",
+    "town": "TRICHY",
+    "substation": "VALAVANTHANKOTTAI 110 / 11 KV SS",
+    "feeder": "VALAVANTHANKOTTAI 110 / 11 KV SS",
+    "localities": [
+      "AYYAMPATTY",
+      "DEVARAYANERI",
+      "KUMARESHAPURAM",
+      "EZHIL NGR",
+      "THIRUNEDUNKULAM",
+      "THONDAIMAN PATTY",
+      "MGR  CLY",
+      "MELA MANGAVANAM",
+      "GANESHAPURAM",
+      "NSK NGR",
+      "SIPCO COMPANY."
+    ],
+    "date": "2026-12-30",
+    "fromTime": "10:00",
+    "toTime": "15:00",
+    "reason": "MONTHLY MAINTENANCE"
+  },
+  {
+    "id": 71,
+    "circle": "TRICHY METRO",
+    "town": "TRICHY",
+    "substation": "NADUPATTY 33/11 KV SS",
+    "feeder": "NADUPATTY 33/11 KV SS",
+    "localities": [
+      "PULLUGAMPATTY",
+      "ELAMANAM",
+      "SEETHAPATTY",
+      "KALLUPATTY",
+      "PUTHUVADY",
+      "KEERANOOR",
+      "RAMAREDDIYAPATTY",
+      "NADUPATTY",
+      "KADAVUR",
+      "JAKKAMPATTY"
+    ],
+    "date": "2026-12-30",
+    "fromTime": "10:00",
+    "toTime": "15:00",
+    "reason": "MONTHLY MAINTENANCE"
+  },
+  {
+    "id": 72,
+    "circle": "TRICHY METRO",
+    "town": "TRICHY",
+    "substation": "COURT CAMPUS SS 110/11 KV  SS",
+    "feeder": "COURT CAMPUS SS 110/11 KV  SS",
+    "localities": [
+      "PUTHUR",
+      "BHEEMA NGR",
+      "COURT",
+      "LAWSONS RD",
+      "MARSING PETTAI",
+      "SENGULAM CLY",
+      "VANNARAPETTAI",
+      "BHARATHI NGR",
+      "WILLIAMS RD",
+      "YWCA",
+      "COMISSIONOR OFF",
+      "MUTHURAJA ST(N",
+      "NADU VAIKOLKARA ST",
+      "PALAIYAM BAZAR",
+      "PATTABIRAMAN ST"
+    ],
+    "date": "2026-12-30",
+    "fromTime": "10:00",
+    "toTime": "15:00",
+    "reason": "EMERGENCY  MAINTENANCE"
+  },
+  {
+    "id": 73,
+    "circle": "TRICHY METRO",
+    "town": "TRICHY",
+    "substation": "VAIYAMPATTY 110/33-11 KV SS",
+    "feeder": "VAIYAMPATTY 110/33-11 KV SS",
+    "localities": [
+      "VAIYAMPATTY",
+      "AASATHROAD",
+      "ILANGKURICHI",
+      "PALATHUR",
+      "AAVARAMPATTY",
+      "KARUNKULAM",
+      "KALKOTHANOOR",
+      "PURATHAKUDY",
+      "PUNGAMPADY",
+      "MANIYARAMPATTY",
+      "MANVATHAI",
+      "SEETHAPATTY",
+      "MK  PILLAIKULAM",
+      "PONNIYAR"
+    ],
+    "date": "2026-12-30",
+    "fromTime": "10:00",
+    "toTime": "15:00",
+    "reason": "EMERGENCY  MAINTENANCE"
+  },
+  {
+    "id": 74,
     "circle": "UDUMALPET",
     "town": "udumalpet",
     "substation": "POOLAVADY 110 KV",
@@ -1087,7 +1217,7 @@
     "reason": "Maintenance"
   },
   {
-    "id": 70,
+    "id": 75,
     "circle": "VILLUPURAM",
     "town": "Kedar",
     "substation": "KEDAR 110/22 KV SS",
@@ -1118,7 +1248,7 @@
     "reason": "Maintenance Work"
   },
   {
-    "id": 71,
+    "id": 76,
     "circle": "VIRUDUNAGAR",
     "town": "Muthuramalingapuram",
     "substation": "MUTHURAMALINGAPURAM",
@@ -1135,7 +1265,7 @@
     "reason": "Substation Maintenance"
   },
   {
-    "id": 72,
+    "id": 77,
     "circle": "VIRUDUNAGAR",
     "town": "Erichanatham",
     "substation": "ERICHANATHAM 110/11  KV",
@@ -1153,7 +1283,7 @@
     "reason": "Substation Maintenance"
   },
   {
-    "id": 73,
+    "id": 78,
     "circle": "VIRUDUNAGAR",
     "town": "Narikudi",
     "substation": "NARIKUDI 33 KV",
@@ -1170,7 +1300,7 @@
     "reason": "Substation Maintenance"
   },
   {
-    "id": 74,
+    "id": 79,
     "circle": "VIRUDUNAGAR",
     "town": "Paralachi",
     "substation": "PARALACHI 33 KV /11 KV",
